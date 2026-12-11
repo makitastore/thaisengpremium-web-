@@ -1,0 +1,1541 @@
+{
+ "products": [
+  {
+   "id": 9005,
+   "slug": "cooldry-polo-50-pcs",
+   "sku": "PGS-240090",
+   "name": "COOLDRY POLO — 50 PCS",
+   "categories": [
+    "new",
+    "clothing",
+    "all"
+   ],
+   "cartonPrice": 500.0,
+   "unitPriceText": "US$ 10.00",
+   "qtyPerCarton": 50,
+   "qtyText": "50 PCS/ CARTON",
+   "origin": "Thailand",
+   "material": "100% Polyester",
+   "hsCodes": [
+    "6105.20.10",
+    "6106.20.00"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [
+    {
+     "name": "Fits",
+     "values": [
+      "Men's 3XL",
+      "Men's L",
+      "Men's M",
+      "Men's XL",
+      "Men's XXL",
+      "Women's L",
+      "Women's M",
+      "Women's XL"
+     ]
+    }
+   ],
+   "descriptionHtml": "<p>Country of origin: Thailand</p>\n<p>Material: 100% Polyester</p>\n<p>Purchased in quantities: 50 PCS/ CARTON</p>\n<p>Price per unit: US$ 10.00</p>\n<ul>\n<li>CoolDry fabric for enhanced comfort</li>\n<li>Moisture-wicking and quick-drying</li>\n<li>Lightweight and breathable</li>\n</ul>",
+   "images": [
+    {
+     "src": "/images/products/cooldry-polo-50-pcs-0.webp",
+     "alt": "COOLDRY POLO — 50 PCS"
+    },
+    {
+     "src": "/images/products/cooldry-polo-50-pcs-1.webp",
+     "alt": "COOLDRY POLO — 50 PCS"
+    },
+    {
+     "src": "/images/products/cooldry-polo-50-pcs-2.webp",
+     "alt": "COOLDRY POLO — 50 PCS"
+    },
+    {
+     "src": "/images/products/cooldry-polo-50-pcs-3.webp",
+     "alt": "COOLDRY POLO — 50 PCS"
+    },
+    {
+     "src": "/images/products/cooldry-polo-50-pcs-4.webp",
+     "alt": "COOLDRY POLO — 50 PCS"
+    },
+    {
+     "src": "/images/products/cooldry-polo-50-pcs-5.webp",
+     "alt": "COOLDRY POLO — 50 PCS"
+    },
+    {
+     "src": "/images/products/cooldry-polo-50-pcs-6.webp",
+     "alt": "COOLDRY POLO — 50 PCS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 9003,
+   "slug": "bottle-opener-keychain-300-pcs",
+   "sku": "PGS-260160",
+   "name": "BOTTLE OPENER KEYCHAIN — 300 PCS",
+   "categories": [
+    "new",
+    "gear",
+    "all"
+   ],
+   "cartonPrice": 840.0,
+   "unitPriceText": "2.80",
+   "qtyPerCarton": 300,
+   "qtyText": "300 PCS/ CARTON",
+   "origin": "China",
+   "material": "Metal",
+   "hsCodes": [
+    "8205.51"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [],
+   "descriptionHtml": "<p>Country of origin: China</p>\n<p>Material: Metal</p>\n<p>Purchased in quantities: 300 PCS/ CARTON</p>\n<p>Price per unit: 2.80</p>\n<ul>\n<li>Durable metal construction for long-lasting use</li>\n<li>Compact size for easy carrying</li>\n</ul>",
+   "images": [
+    {
+     "src": "/images/products/bottle-opener-keychain-300-pcs-0.webp",
+     "alt": "BOTTLE OPENER KEYCHAIN — 300 PCS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 8996,
+   "slug": "black-watch-100-pcs",
+   "sku": "PGS-270010",
+   "name": "BLACK WATCH — 100 PCS",
+   "categories": [
+    "new",
+    "gear",
+    "all"
+   ],
+   "cartonPrice": 1500.0,
+   "unitPriceText": "US$ 15.00",
+   "qtyPerCarton": 100,
+   "qtyText": "100 PCS/ CARTON",
+   "origin": "China",
+   "material": null,
+   "hsCodes": [
+    "9102.11.00"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [],
+   "descriptionHtml": "<p>Country of origin: China</p>\n<p>Purchased in quantities: 100 PCS/ CARTON</p>\n<p>Price per unit: US$ 15.00</p>\n<p>Properties:<br />\nCase material: Black-plated alloy case with logo laser-engraved on the stainless-steel case back<br />\nStrap material: Black natural leather<br />\nDial: Gradual color dial with printed white logo<br />\nMovement: Miyota 2035 &#8211; a highly popular Japanese-made standard quartz movement with three-hand function (hour, minute, and second)<br />\nWater resistance: 3 ATM</p>",
+   "images": [
+    {
+     "src": "/images/products/black-watch-100-pcs-0.webp",
+     "alt": "BLACK WATCH — 100 PCS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 8982,
+   "slug": "gardening-glove-100-pcs",
+   "sku": "PGS-200140",
+   "name": "GARDENING GLOVE — 100 PCS",
+   "categories": [
+    "new",
+    "gear",
+    "all"
+   ],
+   "cartonPrice": 150.0,
+   "unitPriceText": "US$ 1.50",
+   "qtyPerCarton": 100,
+   "qtyText": "100 PCS/ CARTON",
+   "origin": "Malaysia",
+   "material": "Nylon liner with Foam Nitrile (NBR) coating",
+   "hsCodes": [
+    "6116.10.90"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [
+    {
+     "name": "Fits",
+     "values": [
+      "L",
+      "M",
+      "XL"
+     ]
+    }
+   ],
+   "descriptionHtml": "<p>Country of origin: Malaysia</p>\n<p>Materials: <span>Nylon liner with Foam Nitrile (NBR) coating</span></p>\n<p>Size: M L XL</p>\n<p>Color: Black+Blue</p>\n<p>Purchased in quantities: 100 PCS/ CARTON</p>\n<p>Price per unit: US$ 1.50</p>\n<p>&nbsp;</p>\n<p>Feature:</p>\n<p>Coating &#8211; Foamed Nitrile Palm Coated</p>\n<p>Knit Liner &#8211; 13 GUAGE Nylon Makita Blue</p>\n<p>Logo: White Makita logo on the knuckle</p>\n<p>&nbsp;</p>\n<p>Packing Details: 1 pair/poly bag, 10 pairs/big poly bag, 100 pairs/export carton.</p>\n<p>&nbsp;</p>\n<p><span><em><strong>***This item is not available for sale in Europe due to the absence of a CE certificate.</strong></em></span></p>",
+   "images": [
+    {
+     "src": "/images/products/gardening-glove-100-pcs-0.webp",
+     "alt": "GARDENING GLOVE — 100 PCS"
+    },
+    {
+     "src": "/images/products/gardening-glove-100-pcs-1.webp",
+     "alt": "GARDENING GLOVE — 100 PCS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 8878,
+   "slug": "cap-100pcs",
+   "sku": "PGS-250010",
+   "name": "MAKITA CAP — 100 PCS",
+   "categories": [
+    "new",
+    "headwear",
+    "all"
+   ],
+   "cartonPrice": 350.0,
+   "unitPriceText": null,
+   "qtyPerCarton": 100,
+   "qtyText": null,
+   "origin": null,
+   "material": null,
+   "hsCodes": [
+    "6505.00.90"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [],
+   "descriptionHtml": "<p><span>Country of origin: China</span></p>\n<p><span>Material: Cotton 96%, Spandex 4% (Stretch Cotton)</span></p>\n<p>Head size: 58-59 cm for adult</p>\n<p>Color: Black</p>\n<p><span>Purchased in quantities: 100 PCS/ CARTON</span></p>\n<p><span>Price per unit: US$ 3.50</span></p>\n<p>Style: 5 panels structured baseball cap</p>\n<ul>\n<li>Inside fully front with fusible interlining &amp; polyester fabric lining</li>\n<li>Pre-curved peak with top stitch</li>\n<li>Back 4 panels with thread eyelets</li>\n<li>Self-fabric button on top</li>\n</ul>\n<p>Back Closure: Logo &#8220;Makita&#8221; embossed metal clip buckle with grommet hole, matt-silver color</p>\n<p>Logos:</p>\n<ul>\n<li>Center front: 3D embroidery &#8220;Makita&#8221; in white (approx. W 105 mm)</li>\n<li>Wearer back left: Flat embroidery red logo with white text &#8220;XGT&#8221; (approx. 41 mm)</li>\n</ul>",
+   "images": [
+    {
+     "src": "/images/products/cap-100pcs-0.webp",
+     "alt": "MAKITA CAP — 100 PCS"
+    },
+    {
+     "src": "/images/products/cap-100pcs-1.webp",
+     "alt": "MAKITA CAP — 100 PCS"
+    },
+    {
+     "src": "/images/products/cap-100pcs-2.webp",
+     "alt": "MAKITA CAP — 100 PCS"
+    },
+    {
+     "src": "/images/products/cap-100pcs-3.webp",
+     "alt": "MAKITA CAP — 100 PCS"
+    },
+    {
+     "src": "/images/products/cap-100pcs-4.webp",
+     "alt": "MAKITA CAP — 100 PCS"
+    },
+    {
+     "src": "/images/products/cap-100pcs-5.webp",
+     "alt": "MAKITA CAP — 100 PCS"
+    },
+    {
+     "src": "/images/products/cap-100pcs-6.webp",
+     "alt": "MAKITA CAP — 100 PCS"
+    },
+    {
+     "src": "/images/products/cap-100pcs-7.webp",
+     "alt": "YOUR NEW GEAR ARRIVALS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 8850,
+   "slug": "900ml-tumbler-24pcs",
+   "sku": "PGS-240030",
+   "name": "900ml TUMBLER — 24 PCS",
+   "categories": [
+    "new",
+    "gear",
+    "all"
+   ],
+   "cartonPrice": 151.2,
+   "unitPriceText": "US$ 6.30",
+   "qtyPerCarton": 24,
+   "qtyText": "24 PCS/ CARTON",
+   "origin": "China",
+   "material": "PP lid, Stainless steel #304 inner, Stainless steel #201 outer",
+   "hsCodes": [
+    "9617.00.10"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [],
+   "descriptionHtml": "<p>Country of origin: China</p>\n<p>Material: PP lid, Stainless steel #304 inner, Stainless steel #201 outer</p>\n<p>Capacity: 900 ml</p>\n<p>Purchase in quantities: 24 PCS/ CARTON</p>\n<p>Price per unit: US$ 6.30</p>\n<ul>\n<li>Test Report: <a href=\"https://thaisengpremium.com/wp-content/uploads/2025/06/LFGB-TESTING-PGS-240030.pdf\">LFGB TUMBLER TESTING REPORT</a></li>\n</ul>\n<p>&nbsp;</p>\n<p>Details</p>\n<ul>\n<li>Safe by food grade stainless steel</li>\n<li>Excellent temperature retention for both hot and cold with double-wall insulation</li>\n<li>Safe and rust-resistant</li>\n<li>New lid design with integrated handle-secure, leak-proof, and easy to carry</li>\n</ul>\n<p>&nbsp;</p>",
+   "images": [
+    {
+     "src": "/images/products/900ml-tumbler-24pcs-0.webp",
+     "alt": "900ml TUMBLER — 24 PCS"
+    },
+    {
+     "src": "/images/products/900ml-tumbler-24pcs-1.webp",
+     "alt": "900ml TUMBLER — 24 PCS"
+    },
+    {
+     "src": "/images/products/900ml-tumbler-24pcs-2.webp",
+     "alt": "900ml TUMBLER — 24 PCS"
+    },
+    {
+     "src": "/images/products/900ml-tumbler-24pcs-3.webp",
+     "alt": "900ml TUMBLER — 24 PCS"
+    },
+    {
+     "src": "/images/products/900ml-tumbler-24pcs-4.webp",
+     "alt": "900ml TUMBLER — 24 PCS"
+    },
+    {
+     "src": "/images/products/900ml-tumbler-24pcs-5.webp",
+     "alt": "900ml TUMBLER — 24 PCS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 8803,
+   "slug": "chronograph-pair-watch-64pcs",
+   "sku": "PGS-240070",
+   "name": "CHRONOGRAPH PAIR WATCH — 64 PCS",
+   "categories": [
+    "new",
+    "gear",
+    "all"
+   ],
+   "cartonPrice": 1312.0,
+   "unitPriceText": "US$ 20.50",
+   "qtyPerCarton": 64,
+   "qtyText": "64 PCS/ CARTON",
+   "origin": "China",
+   "material": null,
+   "hsCodes": [
+    "9102.11.00"
+   ],
+   "cbm": 0.023,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [
+    {
+     "name": "Fits",
+     "values": [
+      "Mens’ watch (42 mm)",
+      "Woman's watch (37 mm)"
+     ]
+    }
+   ],
+   "descriptionHtml": "<p>Country of origin: China</p>\n<p>Purchased in quantities: 64 PCS/ CARTON</p>\n<p>Price per unit: US$ 20.50</p>\n<p><strong>CHRONOGRAPH PAIR WATCH MEN&#8217;S<br />\n</strong>Size: 42 mm case diameter<br />\nCase thickness: 11.8 mm<br />\nStrap: 22 x 20 mm<br />\nStrap length: 85+125 mm</p>\n<p><strong>CHRONOGRAPH PAIR WATCH WOMEN&#8217;S</strong><br />\nSize: 37 mm case diameter<br />\nCase thickness: 10.6 mm<br />\nStrap: 18 x 16 mm<br />\nStrap length: 75+115 mm</p>\n<p><strong>Other properties:</strong><br />\nPusher: Stainless steel<br />\nLens: Flat mineral lens<br />\nWater resistant: 3 ATM<br />\nCase material: Ion silver-plated alloy case<br />\nStrap material: Black padded rPET strap<br />\nDial: Black, silver raised indexes, and &#8220;Makita&#8221; white logo<br />\nMovt: Powered by a Japan Seiko VD54 chronograph movement, equipped with a high-quality Japanese silver oxide battery</p>",
+   "images": [
+    {
+     "src": "/images/products/chronograph-pair-watch-64pcs-0.webp",
+     "alt": "CHRONOGRAPH PAIR WATCH — 64 PCS"
+    },
+    {
+     "src": "/images/products/chronograph-pair-watch-64pcs-1.webp",
+     "alt": "CHRONOGRAPH PAIR WATCH — 64 PCS"
+    },
+    {
+     "src": "/images/products/chronograph-pair-watch-64pcs-2.webp",
+     "alt": "CHRONOGRAPH PAIR WATCH — 64 PCS"
+    },
+    {
+     "src": "/images/products/chronograph-pair-watch-64pcs-3.webp",
+     "alt": "CHRONOGRAPH PAIR WATCH — 64 PCS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 8740,
+   "slug": "carabiner-multi-tool-24pcs",
+   "sku": "PGS-240020",
+   "name": "CARABINER MULTI TOOL — 36 PCS",
+   "categories": [
+    "new",
+    "gear",
+    "all"
+   ],
+   "cartonPrice": 324.0,
+   "unitPriceText": "US$ 9.00",
+   "qtyPerCarton": 36,
+   "qtyText": "36 PCS/ CARTON",
+   "origin": "China",
+   "material": "Steel",
+   "hsCodes": [
+    "8203.20.00"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [],
+   "descriptionHtml": "<p>Country of origin: China</p>\n<p>Material: Steel</p>\n<p>Purchased in quantities: 36 PCS/ CARTON</p>\n<p>Price per unit: US$ 9.00</p>\n<p>Packaging: 1 Pcs/ black gift box</p>\n<p>Features:</p>\n<ol>\n<li>Needle-nose pliers</li>\n<li>Wire cutters</li>\n<li>Wire stripper</li>\n<li>Carabiner</li>\n<li>large knife blade</li>\n<li>Bottle opener &amp; large flat screwdriver</li>\n<li>Philips screwdriver</li>\n<li>Can opener</li>\n</ol>",
+   "images": [
+    {
+     "src": "/images/products/carabiner-multi-tool-24pcs-0.webp",
+     "alt": "CARABINER MULTI TOOL — 36 PCS"
+    },
+    {
+     "src": "/images/products/carabiner-multi-tool-24pcs-1.webp",
+     "alt": "CARABINER MULTI TOOL — 36 PCS"
+    },
+    {
+     "src": "/images/products/carabiner-multi-tool-24pcs-2.webp",
+     "alt": "CARABINER MULTI TOOL — 36 PCS"
+    },
+    {
+     "src": "/images/products/carabiner-multi-tool-24pcs-3.webp",
+     "alt": "CARABINER MULTI TOOL — 36 PCS"
+    },
+    {
+     "src": "/images/products/carabiner-multi-tool-24pcs-4.webp",
+     "alt": "CARABINER MULTI TOOL — 36 PCS"
+    },
+    {
+     "src": "/images/products/carabiner-multi-tool-24pcs-5.webp",
+     "alt": "CARABINER MULTI TOOL — 36 PCS"
+    },
+    {
+     "src": "/images/products/carabiner-multi-tool-24pcs-6.webp",
+     "alt": "CARABINER MULTI TOOL — 36 PCS"
+    },
+    {
+     "src": "/images/products/carabiner-multi-tool-24pcs-7.webp",
+     "alt": "CARABINER MULTI TOOL — 36 PCS"
+    },
+    {
+     "src": "/images/products/carabiner-multi-tool-24pcs-8.webp",
+     "alt": "CARABINER MULTI TOOL — 36 PCS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 8735,
+   "slug": "key-holder-type-driver-drill-300-pcs",
+   "sku": "PGS-240011",
+   "name": "KEY HOLDER (TYPE : GRINDER) — 300 PCS",
+   "categories": [
+    "new",
+    "gear",
+    "all"
+   ],
+   "cartonPrice": 270.0,
+   "unitPriceText": "US$ 0.90",
+   "qtyPerCarton": 300,
+   "qtyText": "300 PCS/ CARTON",
+   "origin": "Thailand",
+   "material": "High-quality PVC Rubber",
+   "hsCodes": [
+    "3926.90.99"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [],
+   "descriptionHtml": "<p>Country of origin: Thailand</p>\n<p>Material: High-quality PVC Rubber</p>\n<p>Purchased in quantities: 300 PCS/ CARTON</p>\n<p>Price per unit: US$ 0.90</p>\n<ul>\n<li>Breakable resistant</li>\n<li>Fade resistant</li>\n</ul>",
+   "images": [
+    {
+     "src": "/images/products/key-holder-type-driver-drill-300-pcs-0.webp",
+     "alt": "KEY HOLDER (TYPE : GRINDER) — 300 PCS"
+    },
+    {
+     "src": "/images/products/key-holder-type-driver-drill-300-pcs-1.webp",
+     "alt": "KEY HOLDER (TYPE : GRINDER) — 300 PCS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 8721,
+   "slug": "key-holder-type-grinder-300-pcs",
+   "sku": "PGS-240010",
+   "name": "KEY HOLDER (TYPE : DRIVER DRILL) — 300 PCS",
+   "categories": [
+    "new",
+    "gear",
+    "all"
+   ],
+   "cartonPrice": 270.0,
+   "unitPriceText": "US$ 0.90",
+   "qtyPerCarton": 300,
+   "qtyText": "300 PCS/ CARTON",
+   "origin": "Thailand",
+   "material": "High-quality PVC Rubber",
+   "hsCodes": [
+    "3926.90.99"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [],
+   "descriptionHtml": "<p>Country of origin: Thailand</p>\n<p>Material: High-quality PVC Rubber</p>\n<p>Purchased in quantities: 300 PCS/ CARTON</p>\n<p>Price per unit: US$ 0.90</p>\n<ul>\n<li>Breakable resistant</li>\n<li>Fade resistant</li>\n</ul>",
+   "images": [
+    {
+     "src": "/images/products/key-holder-type-grinder-300-pcs-0.webp",
+     "alt": "KEY HOLDER (TYPE : DRIVER DRILL) — 300 PCS"
+    },
+    {
+     "src": "/images/products/key-holder-type-grinder-300-pcs-1.webp",
+     "alt": "KEY HOLDER (TYPE : DRIVER DRILL) — 300 PCS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 8722,
+   "slug": "mini-folding-chair-blue-20pcs",
+   "sku": "PGS-230101-B",
+   "name": "MINI FOLDING CHAIR (Blue) — 20pcs",
+   "categories": [
+    "new",
+    "gear",
+    "all"
+   ],
+   "cartonPrice": 130.0,
+   "unitPriceText": "US$6.50",
+   "qtyPerCarton": 20,
+   "qtyText": "20 pcs / 1 carton",
+   "origin": "China",
+   "material": "600D polyester fabric with powder coated metal framework",
+   "hsCodes": [
+    "9401.79.90"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [],
+   "descriptionHtml": "<p>Material : 600D polyester fabric with powder coated metal framework</p>\n<p>Country of origin : China</p>\n<p>Purchased in quantities : 20 pcs / 1 carton</p>\n<p>Price per unit : US$6.50</p>\n<p>Open size: 28x28x23 cm</p>\n<p>Close size: 10x10x35 cm</p>\n<p>&#8211; Includes carrying bag</p>\n<p>&#8211; Load capacity is up to 100 kg</p>",
+   "images": [
+    {
+     "src": "/images/products/mini-folding-chair-blue-20pcs-0.webp",
+     "alt": "MINI FOLDING CHAIR (Blue) — 20pcs"
+    },
+    {
+     "src": "/images/products/mini-folding-chair-blue-20pcs-1.webp",
+     "alt": "MINI FOLDING CHAIR (Blue) — 20pcs"
+    },
+    {
+     "src": "/images/products/mini-folding-chair-blue-20pcs-2.webp",
+     "alt": "MINI FOLDING CHAIR (Blue) — 20pcs"
+    },
+    {
+     "src": "/images/products/mini-folding-chair-blue-20pcs-3.webp",
+     "alt": "MINI FOLDING CHAIR (Blue) — 20pcs"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 6999,
+   "slug": "wind-breaker-50-pcs",
+   "sku": "PGS-230180",
+   "name": "WIND BREAKER — 50 PCS",
+   "categories": [
+    "new",
+    "clothing",
+    "all"
+   ],
+   "cartonPrice": 900.0,
+   "unitPriceText": "US$ 18.00",
+   "qtyPerCarton": 50,
+   "qtyText": "50 PCS/ CARTON",
+   "origin": "Thailand",
+   "material": "100% Polyester",
+   "hsCodes": [
+    "6203.39.00"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [
+    {
+     "name": "Fits",
+     "values": [
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ],
+   "descriptionHtml": "<p>Country of origin: Thailand</p>\n<p>Material: 100% Polyester</p>\n<p>Purchased in quantities: 50 PCS/ CARTON</p>\n<p>Price per unit: US$ 18.00</p>\n<p>Details:</p>\n<ul>\n<li>Made from surplus fabric by Moreloop platform</li>\n<li>Reduce CO2 emissions from using virgin material</li>\n<li>Lightweight with a smooth touch</li>\n<li>Wind-resistant yet breathable</li>\n<li>Water-repellent</li>\n<li>YKK zipper</li>\n</ul>\n<p>&nbsp;</p>\n<p><strong>This Jacket reduces your carbon footprint by </strong></p>\n<h1><strong>5.47 kg </strong></h1>\n<p>An equivalent of</p>\n<h1><strong>46.01 km. </strong></h1>\n<p>in driving distance.</p>\n<p><strong>Fabric circular economy mindset</strong></p>\n<p>waste up cycling, 100% fabric waste used prevent virgin material production prevent CO2</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+   "images": [
+    {
+     "src": "/images/products/wind-breaker-50-pcs-0.webp",
+     "alt": "WIND BREAKER — 50 PCS"
+    },
+    {
+     "src": "/images/products/wind-breaker-50-pcs-1.webp",
+     "alt": "WIND BREAKER — 50 PCS"
+    },
+    {
+     "src": "/images/products/wind-breaker-50-pcs-2.webp",
+     "alt": "WIND BREAKER — 50 PCS"
+    },
+    {
+     "src": "/images/products/wind-breaker-50-pcs-3.webp",
+     "alt": "WIND BREAKER — 50 PCS"
+    },
+    {
+     "src": "/images/products/wind-breaker-50-pcs-4.webp",
+     "alt": "WIND BREAKER — 50 PCS"
+    },
+    {
+     "src": "/images/products/wind-breaker-50-pcs-5.webp",
+     "alt": "WIND BREAKER — 50 PCS"
+    },
+    {
+     "src": "/images/products/wind-breaker-50-pcs-6.webp",
+     "alt": "WIND BREAKER — 50 PCS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 7013,
+   "slug": "eleece-jacket-20-pcs",
+   "sku": "PGS-230190",
+   "name": "FLEECE JACKET — 20 PCS",
+   "categories": [
+    "new",
+    "clothing",
+    "all"
+   ],
+   "cartonPrice": 260.0,
+   "unitPriceText": "US$ 13.00",
+   "qtyPerCarton": 20,
+   "qtyText": "20 PCS/ CARTON",
+   "origin": "Thailand",
+   "material": "100% Recycled Polyester, Fleece",
+   "hsCodes": [
+    "6202.93"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [
+    {
+     "name": "Fits",
+     "values": [
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ],
+   "descriptionHtml": "<p>Country of origin: Thailand</p>\n<p>Material: 100% Recycled Polyester, Fleece</p>\n<p>Purchased in quantities: 20 PCS/ CARTON</p>\n<p>Price per unit: US$ 13.00</p>\n<p>Details:</p>\n<ul>\n<li>Made from R-PET fabric (Recycled Polyethylene Terephthalate)</li>\n<li>Ultra-soft with superior comfort</li>\n<li>Softly napped interior for added warmth</li>\n<li>Water-repellet</li>\n<li>YKK zipper</li>\n</ul>",
+   "images": [
+    {
+     "src": "/images/products/eleece-jacket-20-pcs-0.webp",
+     "alt": "FLEECE JACKET — 20 PCS"
+    },
+    {
+     "src": "/images/products/eleece-jacket-20-pcs-1.webp",
+     "alt": "FLEECE JACKET — 20 PCS"
+    },
+    {
+     "src": "/images/products/eleece-jacket-20-pcs-2.webp",
+     "alt": "FLEECE JACKET — 20 PCS"
+    },
+    {
+     "src": "/images/products/eleece-jacket-20-pcs-3.webp",
+     "alt": "FLEECE JACKET — 20 PCS"
+    },
+    {
+     "src": "/images/products/eleece-jacket-20-pcs-4.webp",
+     "alt": "FLEECE JACKET — 20 PCS"
+    },
+    {
+     "src": "/images/products/eleece-jacket-20-pcs-5.webp",
+     "alt": "FLEECE JACKET — 20 PCS"
+    },
+    {
+     "src": "/images/products/eleece-jacket-20-pcs-6.webp",
+     "alt": "FLEECE JACKET — 20 PCS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 6898,
+   "slug": "phone-bag-250pcs",
+   "sku": "PGS-230160-S",
+   "name": "PHONE BAG — 250 PCS",
+   "categories": [
+    "gear",
+    "all"
+   ],
+   "cartonPrice": 1675.0,
+   "unitPriceText": null,
+   "qtyPerCarton": 250,
+   "qtyText": null,
+   "origin": null,
+   "material": null,
+   "hsCodes": [
+    "4202.12.99"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [],
+   "descriptionHtml": "<p><span>Country of origin: Thailand</span></p>\n<p><span>Purchased in quantities: 250 PCS/ CARTON</span></p>\n<p><span>Price per unit: US$ 6.70</span></p>\n<p>Size (W x H x T): 13 cm x 16.5 cm x 3.5 cm</p>\n<p><span>Body material: Cloth 1680 PU<br />\n</span><span>Lining material: 210 PU</span></p>\n<ul>\n<li>Water resistant</li>\n<li>Front mesh pocket for quick-access items</li>\n<li>Inside round loop for keychain attachment</li>\n<li>Adjustable black-and-white braided cord strap</li>\n</ul>\n<p>&nbsp;</p>",
+   "images": [
+    {
+     "src": "/images/products/phone-bag-250pcs-0.webp",
+     "alt": "PHONE BAG — 250 PCS"
+    },
+    {
+     "src": "/images/products/phone-bag-250pcs-1.webp",
+     "alt": "PHONE BAG — 250 PCS"
+    },
+    {
+     "src": "/images/products/phone-bag-250pcs-2.webp",
+     "alt": "PHONE BAG — 250 PCS"
+    },
+    {
+     "src": "/images/products/phone-bag-250pcs-3.webp",
+     "alt": "PHONE BAG — 250 PCS"
+    },
+    {
+     "src": "/images/products/phone-bag-250pcs-4.webp",
+     "alt": "PHONE BAG — 250 PCS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 6881,
+   "slug": "xgt-grinder-t-shirt-50-pcs",
+   "sku": "PGS-230140",
+   "name": "XGT GRINDER T-SHIRT — 50 PCS",
+   "categories": [
+    "clothing",
+    "all"
+   ],
+   "cartonPrice": 350.0,
+   "unitPriceText": "US$ 7.00",
+   "qtyPerCarton": 50,
+   "qtyText": "50 PCS/ CARTON",
+   "origin": "Thailand",
+   "material": "50% Cotton, 50% Polyester",
+   "hsCodes": [
+    "6109.10.00"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [
+    {
+     "name": "Color",
+     "values": [
+      "Black",
+      "White"
+     ]
+    },
+    {
+     "name": "Fits",
+     "values": [
+      "L",
+      "XL"
+     ]
+    }
+   ],
+   "descriptionHtml": "<p>Country of origin: Thailand</p>\n<p>Material: 50% Cotton, 50% Polyester</p>\n<p>Purchased in quantities: 50 PCS/ CARTON</p>\n<p>Price per unit: US$ 7.00</p>\n<p>Details:</p>\n<ul>\n<li>Dry Touch by a double-layer weaving structure</li>\n<li>Sweat-absorbing and quick-drying</li>\n<li>Lightweight, thin, and highly breathable</li>\n<li>Well-crafted, durable, and easy to maintain</li>\n<li>Special dye &#8211; colors do not fade or bleed</li>\n</ul>\n<p>Dry Touch supersoft: Control the small polystyrene facial expression after being smooth as CVC.</p>",
+   "images": [
+    {
+     "src": "/images/products/xgt-grinder-t-shirt-50-pcs-0.webp",
+     "alt": "XGT GRINDER T-SHIRT — 50 PCS"
+    },
+    {
+     "src": "/images/products/xgt-grinder-t-shirt-50-pcs-1.webp",
+     "alt": "XGT GRINDER T-SHIRT — 50 PCS"
+    },
+    {
+     "src": "/images/products/xgt-grinder-t-shirt-50-pcs-2.webp",
+     "alt": "XGT GRINDER T-SHIRT — 50 PCS"
+    },
+    {
+     "src": "/images/products/xgt-grinder-t-shirt-50-pcs-3.webp",
+     "alt": "XGT GRINDER T-SHIRT — 50 PCS"
+    },
+    {
+     "src": "/images/products/xgt-grinder-t-shirt-50-pcs-4.webp",
+     "alt": "XGT GRINDER T-SHIRT — 50 PCS"
+    },
+    {
+     "src": "/images/products/xgt-grinder-t-shirt-50-pcs-5.webp",
+     "alt": "XGT GRINDER T-SHIRT — 50 PCS"
+    },
+    {
+     "src": "/images/products/xgt-grinder-t-shirt-50-pcs-6.webp",
+     "alt": "XGT GRINDER T-SHIRT — 50 PCS"
+    },
+    {
+     "src": "/images/products/xgt-grinder-t-shirt-50-pcs-7.webp",
+     "alt": "XGT GRINDER T-SHIRT — 50 PCS"
+    },
+    {
+     "src": "/images/products/xgt-grinder-t-shirt-50-pcs-8.webp",
+     "alt": "XGT GRINDER T-SHIRT — 50 PCS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 6786,
+   "slug": "hammer-multi-tool-24pcs",
+   "sku": "PGS-230120",
+   "name": "HAMMER MULTI TOOL — 24 PCS",
+   "categories": [
+    "gear",
+    "all"
+   ],
+   "cartonPrice": 288.0,
+   "unitPriceText": "US$ 12.00",
+   "qtyPerCarton": 24,
+   "qtyText": "24 PCS/ CARTON",
+   "origin": "China",
+   "material": "Stainless and Aluminum",
+   "hsCodes": [
+    "8205.20"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [],
+   "descriptionHtml": "<p>Country of origin: China</p>\n<p>Material: Stainless and Aluminum</p>\n<p>Purchased in quantities: 24 PCS/ CARTON</p>\n<p>Price per unit: US$ 12.00</p>\n<p>Packaging: 1 Pcs with black pouch/ black gift box</p>\n<p>Features:</p>\n<ol>\n<li>Hammer</li>\n<li>Hex Wrench</li>\n<li>Screwdriver</li>\n<li>Bottle Opener</li>\n<li>Half Serrated Knife Blade</li>\n<li>Pliers &amp; Wire Cutter</li>\n<li>Slot Screwdriver</li>\n<li>File &amp; Large Flat Screwdriver</li>\n<li>Fire Starter &amp; Survival Whistle</li>\n</ol>",
+   "images": [
+    {
+     "src": "/images/products/hammer-multi-tool-24pcs-0.webp",
+     "alt": "HAMMER MULTI TOOL — 24 PCS"
+    },
+    {
+     "src": "/images/products/hammer-multi-tool-24pcs-1.webp",
+     "alt": "HAMMER MULTI TOOL — 24 PCS"
+    },
+    {
+     "src": "/images/products/hammer-multi-tool-24pcs-2.webp",
+     "alt": "HAMMER MULTI TOOL — 24 PCS"
+    },
+    {
+     "src": "/images/products/hammer-multi-tool-24pcs-3.webp",
+     "alt": "HAMMER MULTI TOOL — 24 PCS"
+    },
+    {
+     "src": "/images/products/hammer-multi-tool-24pcs-5.webp",
+     "alt": "HAMMER MULTI TOOL — 24 PCS"
+    },
+    {
+     "src": "/images/products/hammer-multi-tool-24pcs-6.webp",
+     "alt": "HAMMER MULTI TOOL — 24 PCS"
+    },
+    {
+     "src": "/images/products/hammer-multi-tool-24pcs-7.webp",
+     "alt": "HAMMER MULTI TOOL — 24 PCS"
+    },
+    {
+     "src": "/images/products/hammer-multi-tool-24pcs-8.webp",
+     "alt": "HAMMER MULTI TOOL — 24 PCS"
+    },
+    {
+     "src": "/images/products/hammer-multi-tool-24pcs-9.webp",
+     "alt": "HAMMER MULTI TOOL — 24 PCS"
+    },
+    {
+     "src": "/images/products/hammer-multi-tool-24pcs-10.webp",
+     "alt": "HAMMER MULTI TOOL — 24 PCS"
+    },
+    {
+     "src": "/images/products/hammer-multi-tool-24pcs-11.webp",
+     "alt": "HAMMER MULTI TOOL — 24 PCS"
+    },
+    {
+     "src": "/images/products/hammer-multi-tool-24pcs-12.webp",
+     "alt": "HAMMER MULTI TOOL — 24 PCS"
+    },
+    {
+     "src": "/images/products/hammer-multi-tool-24pcs-13.webp",
+     "alt": "HAMMER MULTI TOOL — 24 PCS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 6766,
+   "slug": "mini-folding-chair-20pcs",
+   "sku": "PGS-230100-S",
+   "name": "MINI FOLDING CHAIR (Olive) — 20 PCS",
+   "categories": [
+    "gear",
+    "all"
+   ],
+   "cartonPrice": 130.0,
+   "unitPriceText": "US$ 6.50",
+   "qtyPerCarton": 20,
+   "qtyText": "20 PCS/ CARTON",
+   "origin": "China",
+   "material": "600D Polyester fabric with powder coated metal framework",
+   "hsCodes": [
+    "9401.79.90"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [],
+   "descriptionHtml": "<p>Country of origin: China</p>\n<p>Material: 600D Polyester fabric with powder coated metal framework</p>\n<p>Open size: 28 cm x 28 cm x 23 cm</p>\n<p>Close size: 10 cm x 10 cm x 35 cm</p>\n<p>Purchased in quantities: 20 PCS/ CARTON</p>\n<p>Price per unit: US$ 6.50</p>\n<p>Packaging: 1 Pcs with carrying bag</p>\n<p><strong>**Load capacity is up to 100 kg</strong></p>",
+   "images": [
+    {
+     "src": "/images/products/mini-folding-chair-20pcs-0.webp",
+     "alt": "MINI FOLDING CHAIR (Olive) — 20 PCS"
+    },
+    {
+     "src": "/images/products/mini-folding-chair-20pcs-1.webp",
+     "alt": "MINI FOLDING CHAIR (Olive) — 20 PCS"
+    },
+    {
+     "src": "/images/products/mini-folding-chair-20pcs-2.webp",
+     "alt": "MINI FOLDING CHAIR (Olive) — 20 PCS"
+    },
+    {
+     "src": "/images/products/mini-folding-chair-20pcs-3.webp",
+     "alt": "MINI FOLDING CHAIR (Olive) — 20 PCS"
+    },
+    {
+     "src": "/images/products/mini-folding-chair-20pcs-4.webp",
+     "alt": "MINI FOLDING CHAIR (Olive) — 20 PCS"
+    },
+    {
+     "src": "/images/products/mini-folding-chair-20pcs-5.webp",
+     "alt": "MINI FOLDING CHAIR (Olive) — 20 PCS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 6801,
+   "slug": "water-bottle-50pcs",
+   "sku": "PGS-230130-S",
+   "name": "WATER BOTTLE — 50 PCS",
+   "categories": [
+    "gear",
+    "all"
+   ],
+   "cartonPrice": 200.0,
+   "unitPriceText": "US$ 4.00",
+   "qtyPerCarton": 50,
+   "qtyText": "50 PCS/ CARTON",
+   "origin": "China",
+   "material": "BPA-free Tritan plastic",
+   "hsCodes": [
+    "3923.30.90"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [],
+   "descriptionHtml": "<p>Country of origin: China</p>\n<p>Material: BPA-free Tritan plastic</p>\n<p>Capacity: 550 ml</p>\n<p>Size: 20.2 cm x 6.6 cm</p>\n<p>Purchased in quantities: 50 PCS/ CARTON</p>\n<p>Price per unit: US$ 4.00</p>\n<ul>\n<li>Test Report: <a href=\"https://thaisengpremium.com/wp-content/uploads/2023/12/LFGB-TEST-REPORT.pdf\">LFGB – PGS-230130</a></li>\n</ul>\n<p>&nbsp;</p>\n<p>Details</p>\n<ul>\n<li>Tritan- Eastman plastic from USA</li>\n<li>Crytal clear and glass like</li>\n<li>Heat resistant from -20 to 100°C, safe and odorless</li>\n<li>Inner cap for added protection</li>\n<li>Convenient measurement scale for easy use</li>\n</ul>",
+   "images": [
+    {
+     "src": "/images/products/water-bottle-50pcs-0.webp",
+     "alt": "WATER BOTTLE — 50 PCS"
+    },
+    {
+     "src": "/images/products/water-bottle-50pcs-1.webp",
+     "alt": "WATER BOTTLE — 50 PCS"
+    },
+    {
+     "src": "/images/products/water-bottle-50pcs-2.webp",
+     "alt": "WATER BOTTLE — 50 PCS"
+    },
+    {
+     "src": "/images/products/water-bottle-50pcs-3.webp",
+     "alt": "WATER BOTTLE — 50 PCS"
+    },
+    {
+     "src": "/images/products/water-bottle-50pcs-4.webp",
+     "alt": "WATER BOTTLE — 50 PCS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 6734,
+   "slug": "gardening-tool-set-20sets",
+   "sku": "PGS-230090-S",
+   "name": "GARDENING TOOL SET  —  20 SETS",
+   "categories": [
+    "gear",
+    "all"
+   ],
+   "cartonPrice": 180.0,
+   "unitPriceText": "US$ 9.00",
+   "qtyPerCarton": 20,
+   "qtyText": "20 SETS/ CARTON",
+   "origin": "Taiwan",
+   "material": "",
+   "hsCodes": [
+    "8201.30.10"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [],
+   "descriptionHtml": "<p>Country of origin: Taiwan</p>\n<p>Purchased in quantities: 20 SETS/ CARTON</p>\n<p>Package: 1 set packed in a white box with one-color printed logo (32.5 × 10 × 7.5 cm)</p>\n<p>Price per unit: US$ 9.00</p>\n<p>Materials:</p>\n<ul>\n<li>Trowel (282 mm) &#8211; CR-Molybdenum alloy steel blade with PP/TPR ergonomic handle</li>\n<li>Cultivator (257 mm) -Iron blade with PP/TPR ergonomic handle</li>\n<li>Weeder with Lever (330 mm) &#8211; Iron blade with PP/TPR ergonomic handle</li>\n</ul>",
+   "images": [
+    {
+     "src": "/images/products/gardening-tool-set-20sets-0.webp",
+     "alt": "GARDENING TOOL SET  —  20 SETS"
+    },
+    {
+     "src": "/images/products/gardening-tool-set-20sets-1.webp",
+     "alt": "GARDENING TOOL SET  —  20 SETS"
+    },
+    {
+     "src": "/images/products/gardening-tool-set-20sets-2.webp",
+     "alt": "GARDENING TOOL SET  —  20 SETS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 6715,
+   "slug": "canvas-bag-100pcs",
+   "sku": "PGS-230070",
+   "name": "CANVAS BAG  —  100 PCS",
+   "categories": [
+    "gear",
+    "all"
+   ],
+   "cartonPrice": 250.0,
+   "unitPriceText": "US$ 2.50",
+   "qtyPerCarton": 100,
+   "qtyText": "100 PCS/ CARTON",
+   "origin": "China",
+   "material": "12 oz. Primary Color Canvas",
+   "hsCodes": [
+    "4202.22.20"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [],
+   "descriptionHtml": "<p>Country of origin: China</p>\n<p>Material: 12 oz. Primary Color Canvas</p>\n<p>Size (W x H x D): 36 cm x 38.5 cm x 7 cm (Bottom gusset)</p>\n<p>Handle: 2.3 cm x 60 cm</p>\n<p>Purchased in quantities: 100 PCS/ CARTON</p>\n<p>Price per unit: US$ 2.50</p>\n<p>&nbsp;</p>",
+   "images": [
+    {
+     "src": "/images/products/canvas-bag-100pcs-0.webp",
+     "alt": "CANVAS BAG  —  100 PCS"
+    },
+    {
+     "src": "/images/products/canvas-bag-100pcs-1.webp",
+     "alt": "CANVAS BAG  —  100 PCS"
+    },
+    {
+     "src": "/images/products/canvas-bag-100pcs-2.webp",
+     "alt": "CANVAS BAG  —  100 PCS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 6366,
+   "slug": "xgt-polo-shirt-50pcs",
+   "sku": "PGS-230020",
+   "name": "XGT POLO SHIRT  —  50 PCS",
+   "categories": [
+    "clothing",
+    "all"
+   ],
+   "cartonPrice": 650.0,
+   "unitPriceText": null,
+   "qtyPerCarton": 50,
+   "qtyText": null,
+   "origin": null,
+   "material": null,
+   "hsCodes": [
+    "6105.10.00"
+   ],
+   "cbm": 0.07,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [
+    {
+     "name": "Fits",
+     "values": [
+      "Men's 3XL",
+      "Men's L",
+      "Men's M",
+      "Men's XL",
+      "Men's XXL",
+      "Women's L",
+      "Women's M",
+      "Women's XL"
+     ]
+    }
+   ],
+   "descriptionHtml": "<p><span>Country of origin: Thailand</span></p>\n<p><span>Material: 90% Cotton, 10% Spandex</span></p>\n<p><span>Purchased in quantities: 50 PCS/ CARTON</span></p>\n<p><span>Price per unit: US$ 13.00</span></p>\n<p><span>Label includes: material composition, washing instructions, and country of origin.</span></p>\n<p>Details:</p>\n<ul>\n<li>Made from natural cotton fibers</li>\n<li>Excellent breathability</li>\n<li>heat resistant</li>\n<li>Flame and shrink resistant</li>\n<li>Washable with detergent</li>\n</ul>",
+   "images": [
+    {
+     "src": "/images/products/xgt-polo-shirt-50pcs-0.webp",
+     "alt": "XGT POLO SHIRT  —  50 PCS"
+    },
+    {
+     "src": "/images/products/xgt-polo-shirt-50pcs-1.webp",
+     "alt": "XGT POLO SHIRT  —  50 PCS"
+    },
+    {
+     "src": "/images/products/xgt-polo-shirt-50pcs-2.webp",
+     "alt": "XGT POLO SHIRT  —  50 PCS"
+    },
+    {
+     "src": "/images/products/xgt-polo-shirt-50pcs-3.webp",
+     "alt": "XGT POLO SHIRT  —  50 PCS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 6353,
+   "slug": "xgt-t-shirt-50pc",
+   "sku": "PGS-230010",
+   "name": "XGT T-SHIRT  —  50 PCS",
+   "categories": [
+    "clothing",
+    "all"
+   ],
+   "cartonPrice": 390.0,
+   "unitPriceText": "US$ 7.80",
+   "qtyPerCarton": 50,
+   "qtyText": "50 PCS/ CARTON",
+   "origin": "Thailand",
+   "material": "90% Cotton, 10% Spandex",
+   "hsCodes": [
+    "6109.10.00"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [
+    {
+     "name": "Fits",
+     "values": [
+      "L",
+      "M",
+      "XL",
+      "XXL"
+     ]
+    }
+   ],
+   "descriptionHtml": "<p>Country of origin: Thailand</p>\n<p>Material: 90% Cotton, 10% Spandex</p>\n<p>Purchased in quantities: 50 PCS/ CARTON</p>\n<p>Price per unit: US$ 7.80</p>\n<p>Label includes: material composition, washing instructions, and country of origin.</p>\n<h3>SOFT TO TOUCH, BUILT TO MOVE</h3>\n<p>Details:</p>\n<ul>\n<li>Made from natural cotton fibers, soft, and highly flexible</li>\n<li>Excellent breathability</li>\n<li>Heat resistant</li>\n<li>Flame and shrink resistant</li>\n<li>Washable with detergent</li>\n</ul>",
+   "images": [
+    {
+     "src": "/images/products/xgt-t-shirt-50pc-0.webp",
+     "alt": "XGT T-SHIRT  —  50 PCS"
+    },
+    {
+     "src": "/images/products/xgt-t-shirt-50pc-1.webp",
+     "alt": "XGT T-SHIRT  —  50 PCS"
+    },
+    {
+     "src": "/images/products/xgt-t-shirt-50pc-2.webp",
+     "alt": "XGT T-SHIRT  —  50 PCS"
+    },
+    {
+     "src": "/images/products/xgt-t-shirt-50pc-3.webp",
+     "alt": "XGT T-SHIRT  —  50 PCS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 6302,
+   "slug": "inflatable-impact-wrench-xgt-10pcs",
+   "sku": "PGS-220240",
+   "name": "INFLATABLE IMPACT WRENCH XGT  —  10 PCS",
+   "categories": [
+    "gear",
+    "all"
+   ],
+   "cartonPrice": 320.0,
+   "unitPriceText": "US$ 32.00",
+   "qtyPerCarton": 10,
+   "qtyText": "10 PCS/ CARTON",
+   "origin": "Taiwan",
+   "material": "0.25 mm PVC (Phthalate free standard)",
+   "hsCodes": [
+    "3926.90.90"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [],
+   "descriptionHtml": "<p>Country of origin: Taiwan</p>\n<p>Material: 0.25 mm PVC (Phthalate free standard)</p>\n<p>Model: TW001G</p>\n<p>Size: Height 100 cm</p>\n<p>Purchased in quantities: 10 PCS/ CARTON</p>\n<p>Price per unit: US$ 32.00</p>\n<p>&nbsp;</p>\n<ul>\n<li>Inflating Instruction with Country of Origin is attached.</li>\n</ul>\n<p><a href=\"https://thaisengpremium.com/wp-content/uploads/2018/11/Inflating-Instruction-in-Multi-Language-with-Country-of-Origin.pdf\">Inflating Instruction in Multi Language with Country of Origin</a></p>\n<ul>\n<li>Repair Patch and Repair Instruction is attached.</li>\n</ul>\n<p><a href=\"https://thaisengpremium.com/wp-content/uploads/2018/11/Repair-Patch-in-Multi-Language.pdf\">Repair Patch in Multi Language</a></p>\n<ul>\n<li>Instruction Language: English, German, French, Spanish, Russian, Chinese, Thai</li>\n</ul>\n<p>**<strong>Use for display purposes only. Do not use as a toy balloon.</strong></p>\n<p>&nbsp;</p>",
+   "images": [
+    {
+     "src": "/images/products/inflatable-impact-wrench-xgt-10pcs-0.webp",
+     "alt": "INFLATABLE IMPACT WRENCH XGT  —  10 PCS"
+    },
+    {
+     "src": "/images/products/inflatable-impact-wrench-xgt-10pcs-1.webp",
+     "alt": "INFLATABLE IMPACT WRENCH XGT  —  10 PCS"
+    },
+    {
+     "src": "/images/products/inflatable-impact-wrench-xgt-10pcs-2.webp",
+     "alt": "INFLATABLE IMPACT WRENCH XGT  —  10 PCS"
+    },
+    {
+     "src": "/images/products/inflatable-impact-wrench-xgt-10pcs-3.webp",
+     "alt": "INFLATABLE IMPACT WRENCH XGT  —  10 PCS"
+    },
+    {
+     "src": "/images/products/inflatable-impact-wrench-xgt-10pcs-4.webp",
+     "alt": "INFLATABLE IMPACT WRENCH XGT  —  10 PCS"
+    },
+    {
+     "src": "/images/products/inflatable-impact-wrench-xgt-10pcs-5.webp",
+     "alt": "INFLATABLE IMPACT WRENCH XGT  —  10 PCS"
+    },
+    {
+     "src": "/images/products/inflatable-impact-wrench-xgt-10pcs-6.webp",
+     "alt": "INFLATABLE IMPACT WRENCH XGT  —  10 PCS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 6301,
+   "slug": "multi-tool-48pcs",
+   "sku": "PGS-120040",
+   "name": "MULTI TOOL  —  48 PCS",
+   "categories": [
+    "gear",
+    "all"
+   ],
+   "cartonPrice": 264.0,
+   "unitPriceText": "US$ 5.50",
+   "qtyPerCarton": 48,
+   "qtyText": "48 PCS/ CARTON",
+   "origin": "China",
+   "material": "Steel",
+   "hsCodes": [
+    "8205.59.00"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [],
+   "descriptionHtml": "<p>Country of origin: China</p>\n<p>Material: Steel</p>\n<p>Size (H x W x D): 10 cm x 4.5 cm x 2.2 cm</p>\n<p>Purchased in quantities: 48 PCS/ CARTON</p>\n<p>Price per unit: US$ 5.50</p>\n<p>Packaging: 1 Pcs with a black pouch/ black gift box</p>\n<p>Features:</p>\n<ol>\n<li>File</li>\n<li>Knife blade</li>\n<li>Phillips screwdriver</li>\n<li>Bottle opener</li>\n<li>Serrated knife</li>\n<li>Saw</li>\n<li>Slot screwdriver</li>\n<li>Can opener</li>\n</ol>",
+   "images": [
+    {
+     "src": "/images/products/multi-tool-48pcs-0.webp",
+     "alt": "MULTI TOOL  —  48 PCS"
+    },
+    {
+     "src": "/images/products/multi-tool-48pcs-1.webp",
+     "alt": "MULTI TOOL  —  48 PCS"
+    },
+    {
+     "src": "/images/products/multi-tool-48pcs-2.webp",
+     "alt": "MULTI TOOL  —  48 PCS"
+    },
+    {
+     "src": "/images/products/multi-tool-48pcs-3.webp",
+     "alt": "MULTI TOOL  —  48 PCS"
+    },
+    {
+     "src": "/images/products/multi-tool-48pcs-4.webp",
+     "alt": "MULTI TOOL  —  48 PCS"
+    },
+    {
+     "src": "/images/products/multi-tool-48pcs-5.webp",
+     "alt": "MULTI TOOL  —  48 PCS"
+    },
+    {
+     "src": "/images/products/multi-tool-48pcs-6.webp",
+     "alt": "MULTI TOOL  —  48 PCS"
+    },
+    {
+     "src": "/images/products/multi-tool-48pcs-7.webp",
+     "alt": "MULTI TOOL  —  48 PCS"
+    },
+    {
+     "src": "/images/products/multi-tool-48pcs-8.webp",
+     "alt": "MULTI TOOL  —  48 PCS"
+    },
+    {
+     "src": "/images/products/multi-tool-48pcs-9.webp",
+     "alt": "MULTI TOOL  —  48 PCS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 6300,
+   "slug": "mug-cup-24pcs",
+   "sku": "PGS-210160",
+   "name": "MUG CUP  —  24 PCS",
+   "categories": [
+    "gear",
+    "all"
+   ],
+   "cartonPrice": 148.8,
+   "unitPriceText": "US$ 6.20",
+   "qtyPerCarton": 24,
+   "qtyText": "24 PCS/ CARTON",
+   "origin": "China",
+   "material": "Stainless steel",
+   "hsCodes": [
+    "9617.00.10"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [],
+   "descriptionHtml": "<p>Country of origin: China</p>\n<p>Material: Stainless steel</p>\n<p>Capacity: 350 ml</p>\n<p>Size: 11.3 cm x 8.5 cm</p>\n<p>Purchased in quantities: 24 PCS/ CARTON</p>\n<p>Price per unit: US$ 6.20</p>\n<p>Packaging: 1 Pcs/ white gift box</p>\n<ul>\n<li>Test Report: <a href=\"https://thaisengpremium.com/wp-content/uploads/2023/02/LFGB-PGS-210160.pdf\">LFGB &#8211; PGS-210160</a></li>\n</ul>\n<p>&nbsp;</p>",
+   "images": [
+    {
+     "src": "/images/products/mug-cup-24pcs-0.webp",
+     "alt": "MUG CUP  —  24 PCS"
+    },
+    {
+     "src": "/images/products/mug-cup-24pcs-1.webp",
+     "alt": "MUG CUP  —  24 PCS"
+    },
+    {
+     "src": "/images/products/mug-cup-24pcs-2.webp",
+     "alt": "MUG CUP  —  24 PCS"
+    },
+    {
+     "src": "/images/products/mug-cup-24pcs-3.webp",
+     "alt": "MUG CUP  —  24 PCS"
+    },
+    {
+     "src": "/images/products/mug-cup-24pcs-4.webp",
+     "alt": "MUG CUP  —  24 PCS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 6299,
+   "slug": "thermal-flask-30pcs",
+   "sku": "PGS-170170",
+   "name": "THERMAL FLASK  —  30 PCS",
+   "categories": [
+    "gear",
+    "all"
+   ],
+   "cartonPrice": 171.0,
+   "unitPriceText": "US$ 5.70",
+   "qtyPerCarton": 30,
+   "qtyText": "30 PCS/ CARTON",
+   "origin": "China",
+   "material": "Stainless steel",
+   "hsCodes": [
+    "9617.00.10"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [],
+   "descriptionHtml": "<p>Country of origin: China</p>\n<p>Material: Stainless steel</p>\n<p>Capacity: 500 ml</p>\n<p>Size: 23.5 x 6.6 cm</p>\n<p>Purchased in quantities: 30 PCS/ CARTON</p>\n<p>Price per unit: US$ 5.70</p>\n<p>Packaging: 1 Pcs/ white gift box</p>\n<ul>\n<li>Test Report: <a href=\"https://thaisengpremium.com/wp-content/uploads/2023/02/LFGB-PGS-170170.pdf\">LFGB &#8211; PGS-170170</a></li>\n</ul>",
+   "images": [
+    {
+     "src": "/images/products/thermal-flask-30pcs-0.webp",
+     "alt": "THERMAL FLASK  —  30 PCS"
+    },
+    {
+     "src": "/images/products/thermal-flask-30pcs-1.webp",
+     "alt": "THERMAL FLASK  —  30 PCS"
+    },
+    {
+     "src": "/images/products/thermal-flask-30pcs-2.webp",
+     "alt": "THERMAL FLASK  —  30 PCS"
+    },
+    {
+     "src": "/images/products/thermal-flask-30pcs-3.webp",
+     "alt": "THERMAL FLASK  —  30 PCS"
+    },
+    {
+     "src": "/images/products/thermal-flask-30pcs-4.webp",
+     "alt": "THERMAL FLASK  —  30 PCS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 6298,
+   "slug": "folding-umbrella-40pcs",
+   "sku": "PGS-230060",
+   "name": "FOLDING UMBRELLA  —  40 PCS",
+   "categories": [
+    "gear",
+    "all"
+   ],
+   "cartonPrice": 340.0,
+   "unitPriceText": "US$ 8.50",
+   "qtyPerCarton": 40,
+   "qtyText": "40 PCS/ CARTON",
+   "origin": "Thailand",
+   "material": "Aluminum frame with fiber spokes and poly fabric",
+   "hsCodes": [
+    "6601.91.00"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [],
+   "descriptionHtml": "<p>Country of origin: Thailand</p>\n<p>Material: Aluminum frame with fiber spokes and poly fabric</p>\n<p>Purchased in quantities: 40 PCS/ CARTON</p>\n<p>Price per unit: US$ 8.50</p>\n<ul>\n<li>Lightweight and durable construction</li>\n<li>Easily closes even when inverted</li>\n<li>UV-Coated poly fabric for added protection</li>\n</ul>",
+   "images": [
+    {
+     "src": "/images/products/folding-umbrella-40pcs-0.webp",
+     "alt": "FOLDING UMBRELLA  —  40 PCS"
+    },
+    {
+     "src": "/images/products/folding-umbrella-40pcs-1.webp",
+     "alt": "FOLDING UMBRELLA  —  40 PCS"
+    },
+    {
+     "src": "/images/products/folding-umbrella-40pcs-2.webp",
+     "alt": "FOLDING UMBRELLA  —  40 PCS"
+    },
+    {
+     "src": "/images/products/folding-umbrella-40pcs-3.webp",
+     "alt": "FOLDING UMBRELLA  —  40 PCS"
+    },
+    {
+     "src": "/images/products/folding-umbrella-40pcs-4.webp",
+     "alt": "FOLDING UMBRELLA  —  40 PCS"
+    },
+    {
+     "src": "/images/products/folding-umbrella-40pcs-5.webp",
+     "alt": "FOLDING UMBRELLA  —  40 PCS"
+    },
+    {
+     "src": "/images/products/folding-umbrella-40pcs-6.webp",
+     "alt": "FOLDING UMBRELLA  —  40 PCS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 6297,
+   "slug": "trekking-hat-100pcs",
+   "sku": "PGS-230050",
+   "name": "TREKKING HAT  —  100 PCS",
+   "categories": [
+    "headwear",
+    "all"
+   ],
+   "cartonPrice": 700.0,
+   "unitPriceText": "US$ 7.00",
+   "qtyPerCarton": 100,
+   "qtyText": "100 PCS/ CARTON",
+   "origin": "Thailand",
+   "material": "Nylon Ripstop",
+   "hsCodes": [
+    "6505.00.90"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [],
+   "descriptionHtml": "<p>Material: Nylon Ripstop</p>\n<p>Head size: 60-61 cm</p>\n<p>Country of origin: Thailand</p>\n<p>Purchased in quantities: 100 PCS/ CARTON</p>\n<p>Price per unit: US$ 7.00</p>\n<ul>\n<li>Pull-down drawcord helps it stay in place</li>\n<li>Breathable, sweat-wicking design with vents</li>\n<li>Size adjustable</li>\n</ul>",
+   "images": [
+    {
+     "src": "/images/products/trekking-hat-100pcs-0.webp",
+     "alt": "TREKKING HAT  —  100 PCS"
+    },
+    {
+     "src": "/images/products/trekking-hat-100pcs-1.webp",
+     "alt": "TREKKING HAT  —  100 PCS"
+    },
+    {
+     "src": "/images/products/trekking-hat-100pcs-2.webp",
+     "alt": "TREKKING HAT  —  100 PCS"
+    },
+    {
+     "src": "/images/products/trekking-hat-100pcs-3.webp",
+     "alt": "TREKKING HAT  —  100 PCS"
+    },
+    {
+     "src": "/images/products/trekking-hat-100pcs-4.webp",
+     "alt": "TREKKING HAT  —  100 PCS"
+    },
+    {
+     "src": "/images/products/trekking-hat-100pcs-5.webp",
+     "alt": "TREKKING HAT  —  100 PCS"
+    }
+   ],
+   "date": null
+  },
+  {
+   "id": 6296,
+   "slug": "non-woven-bag-a4-150pcs",
+   "sku": "PGS-230030",
+   "name": "NON-WOVEN BAG A4  —  150 PCS",
+   "categories": [
+    "gear",
+    "all"
+   ],
+   "cartonPrice": 90.0,
+   "unitPriceText": "US$ 0.60",
+   "qtyPerCarton": 150,
+   "qtyText": "150 PCS/ CARTON",
+   "origin": "Thailand",
+   "material": null,
+   "hsCodes": [
+    "4202.22.20"
+   ],
+   "cbm": null,
+   "weightKg": null,
+   "dimensionsCm": null,
+   "options": [],
+   "descriptionHtml": "<p>Country of origin: Thailand</p>\n<p>Purchased in quantities: 150 PCS/ CARTON</p>\n<p>Price per unit: US$ 0.60</p>\n<p>Size (W x H): 28 cm x 35 cm (A4 size)</p>\n<p>Color: Black</p>",
+   "images": [
+    {
+     "src": "/images/products/non-woven-bag-a4-150pcs-0.webp",
+     "alt": "NON-WOVEN BAG A4  —  150 PCS"
+    },
+    {
+     "src": "/images/products/non-woven-bag-a4-150pcs-1.webp",
+     "alt": "NON-WOVEN BAG A4  —  150 PCS"
+    },
+    {
+     "src": "/images/products/non-woven-bag-a4-150pcs-2.webp",
+     "alt": "NON-WOVEN BAG A4  —  150 PCS"
+    }
+   ],
+   "date": null
+  }
+ ],
+ "categories": [
+  {
+   "slug": "all",
+   "name": "All Products",
+   "count": 29,
+   "image": "/images/cat-all.webp"
+  },
+  {
+   "slug": "clothing",
+   "name": "Clothing",
+   "count": 6,
+   "image": "/images/cat-clothing.webp"
+  },
+  {
+   "slug": "gear",
+   "name": "Gear",
+   "count": 21,
+   "image": "/images/cat-gear.webp"
+  },
+  {
+   "slug": "headwear",
+   "name": "Headwear",
+   "count": 2,
+   "image": "/images/cat-headwear.webp"
+  },
+  {
+   "slug": "new",
+   "name": "New",
+   "count": 13,
+   "image": "/images/cat-new.webp"
+  }
+ ]
+}
