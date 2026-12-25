@@ -3,16 +3,19 @@
 @theme {
   --color-brand: #00778b;
   --color-brand-dark: #005f6f;
-  --color-accent: #dd3333;
-  --color-accent-dark: #c02a2a;
+  --color-accent: #d7001f;
+  --color-accent-dark: #b0001a;
   --color-pink: #cc3366;
-  --color-ink: #262626;
+  --color-ink: #1f1f3d;
+  --color-text: #262626;
   --color-body: #333333;
   --color-muted: #636363;
   --color-line: #e5e5e5;
   --color-soft: #f5f5f5;
   --font-heading: "Jost", system-ui, sans-serif;
-  --font-sans: "Roboto", -apple-system, "Segoe UI", Arial, sans-serif;
+  --font-script: "Allura", cursive;
+  --font-sans: "Jost", -apple-system, "Segoe UI", Arial, sans-serif;
+  --font-roboto: "Roboto", -apple-system, "Segoe UI", Arial, sans-serif;
 }
 
 @layer base {
@@ -51,10 +54,10 @@
   background: var(--color-accent);
   color: #fff;
   font-family: var(--font-sans);
-  font-weight: 500;
+  font-weight: 400;
   font-size: 15px;
   padding: 10px 22px;
-  border-radius: 3px;
+  border-radius: 0;
   transition: background 0.2s;
   cursor: pointer;
 }
@@ -141,4 +144,17 @@
   body {
     background: #fff;
   }
+}
+
+.btn-dark {
+  background: #222;
+}
+.btn-dark:hover {
+  background: #000;
+}
+.btn-gray {
+  background: #8c8c8c;
+}
+.btn-gray:hover {
+  background: #6f6f6f;
 }

@@ -26,6 +26,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   const [categories, related] = await Promise.all([commerce.listCategories(), relatedProducts(product)]);
   const cats = categories.filter((c) => product.categories.includes(c.slug));
   const mainCat = cats.find((c) => c.slug !== "all" && c.slug !== "new");
+  const isApparel = product.categories.includes("clothing");
 
   const info: [string, string][] = [];
   if (product.weightKg) info.push(["Weight", `${product.weightKg} kg`]);
@@ -42,23 +43,73 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
           { label: product.name },
         ]}
       />
-      <div className="mt-8 grid gap-10 lg:grid-cols-2 lg:gap-14">
+      <div className="mt-10 grid gap-10 lg:grid-cols-2 lg:gap-12">
         <ProductGallery images={product.images} name={product.name} />
         <div>
-          <h1 className="text-[28px] font-normal leading-tight lg:text-[34px]">{product.name}</h1>
-          <p className="mt-3 font-heading text-[24px] text-muted">{money(product.cartonPrice)}</p>
-          <h2 className="mt-4 text-[18px] font-medium">Item No. {product.sku}</h2>
-          <ProductBuyBox product={product} />
-          <div className="mt-8 space-y-1 border-t border-line pt-6 text-[14px] text-muted">
-            <div>
-              <span className="text-ink">SKU:</span> {product.sku}
-            </div>
-            <div>
-              <span className="text-ink">Categories:</span>{" "}
+          <h1 className="text-[28px] font-medium leading-tight lg:text-[32px]">{product.name}</h1>
+          <p className="mt-4 text-[32px] font-medium text-muted">{money(product.cartonPrice)}</p>
+          <div className="mt-5 space-y-1 text-[17px] text-text">
+            {product.material && <p>Material: {product.material}</p>}
+            {product.qtyPerCarton && <p>Purchased in quantities of {product.qtyPerCarton} units</p>}
+            {product.unitPriceText && <p>Price per unit: {product.unitPriceText}</p>}
+          </div>
+          <p className="mt-4 text-[15px] text-muted">Item No. {product.sku}</p>
+          <ProductBuyBox product={product} showSizeChart={isApparel} />
+
+          <div className="mt-12">
+            <ProductTabs
+              tabs={[
+                {
+                  id: "description",
+                  label: "Description",
+                  content: (
+                    <div
+                      className="prose-product text-[17px] leading-relaxed text-text"
+                      dangerouslySetInnerHTML={{ __html: product.descriptionHtml }}
+                    />
+                  ),
+                },
+                {
+                  id: "packing",
+                  label: "Packing Information",
+                  content: (
+                    <table className="w-full border-collapse text-[16px]">
+                      <tbody>
+                        {info.map(([k, v]) => (
+                          <tr key={k} className="border-b border-line">
+                            <th className="w-40 py-3 pr-4 text-left font-medium text-text">{k}</th>
+                            <td className="py-3 text-muted">{v}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  ),
+                },
+                {
+                  id: "sample",
+                  label: "Sample Order",
+                  content: (
+                    <div className="text-[17px] leading-relaxed text-text">
+                      <p>
+                        We provide samples of this product free of charge, limited to 1 piece of each item (1 of each size). Shipping
+                        charges are the responsibility of the customer.
+                      </p>
+                      <Link href="/sample" className="btn mt-5">
+                        Request a sample
+                      </Link>
+                    </div>
+                  ),
+                },
+              ]}
+            />
+            <div className="mt-2 border-t border-line pt-5 text-[16px] text-text">
+              <span>Sku:</span> <span className="text-muted">{product.sku}</span>
+              <span className="mx-3 text-line">|</span>
+              <span>Categories:</span>{" "}
               {cats.map((c, i) => (
                 <span key={c.slug}>
                   {i > 0 && ", "}
-                  <Link className="hover:text-accent" href={c.slug === "all" ? "/shop" : `/product-category/${c.slug}`}>
+                  <Link className="text-muted hover:text-accent" href={c.slug === "all" ? "/shop" : `/product-category/${c.slug}`}>
                     {c.name}
                   </Link>
                 </span>
@@ -68,42 +119,9 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
         </div>
       </div>
 
-      <div className="mt-16">
-        <ProductTabs
-          tabs={[
-            {
-              id: "description",
-              label: "Description",
-              content: (
-                <div
-                  className="prose-product max-w-3xl leading-relaxed"
-                  dangerouslySetInnerHTML={{ __html: product.descriptionHtml }}
-                />
-              ),
-            },
-            {
-              id: "packing",
-              label: "Packing Information",
-              content: (
-                <table className="w-full max-w-2xl border-collapse text-[15px]">
-                  <tbody>
-                    {info.map(([k, v]) => (
-                      <tr key={k} className="border-b border-line">
-                        <th className="w-40 py-3 pr-4 text-left font-heading font-medium text-ink">{k}</th>
-                        <td className="py-3 text-muted">{v}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              ),
-            },
-          ]}
-        />
-      </div>
-
       {related.length > 0 && (
         <section className="mt-16">
-          <h2 className="mb-8 text-center text-[32px] font-normal">Related products</h2>
+          <h2 className="mb-10 text-center text-[32px] font-normal">Related products</h2>
           <ProductGrid products={related} />
         </section>
       )}

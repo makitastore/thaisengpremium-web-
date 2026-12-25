@@ -1,19 +1,20 @@
 /**
  * Home page content (was Slider Revolution + Elementor on the old site).
- * Images are product photos for now; swap in the original banner artwork.
+ * Hero and banners use the same lifestyle photos as the old slider/banners where they were in the catalog;
+ * the third banner and the second slide are stand-ins.
  */
 export const heroSlides = [
   {
     eyebrow: "Menswear",
     title: "XGT Beyond Limits",
     cta: { label: "Shop now", href: "/product-category/clothing" },
-    image: "/images/products/xgt-t-shirt-50pc-0.webp",
+    image: "/images/banner-xgt-t-shirt-50pc-2.webp",
   },
   {
     eyebrow: "New arrival",
     title: "CoolDry Polo",
     cta: { label: "Shop now", href: "/product/cooldry-polo-50-pcs" },
-    image: "/images/products/cooldry-polo-50-pcs-0.webp",
+    image: "/images/products/cooldry-polo-50-pcs-2.webp",
   },
 ];
 
@@ -22,8 +23,8 @@ export const banners = [
     kicker: "Find your gear",
     title: "Thermal Mug",
     sub: "From Thaiseng Premium Goods",
-    href: "/product/900ml-tumbler-24pcs",
-    image: "/images/products/900ml-tumbler-24pcs-0.webp",
+    href: "/product/mug-cup-24pcs",
+    image: "/images/banner-mug-cup-24pcs-4.webp",
     dark: true,
   },
   {
@@ -31,7 +32,7 @@ export const banners = [
     title: "Makita Cap",
     sub: "Now arrival!",
     href: "/product/cap-100pcs",
-    image: "/images/products/cap-100pcs-0.webp",
+    image: "/images/banner-cap-100pcs-6.webp",
     dark: true,
   },
   {
@@ -39,8 +40,8 @@ export const banners = [
     title: "Folding Chair",
     sub: "Blue & Olive",
     href: "/product-category/gear",
-    image: "/images/products/mini-folding-chair-blue-20pcs-0.webp",
-    dark: false,
+    image: "/images/banner-mini-folding-chair-20pcs-4.webp",
+    dark: true,
   },
 ];
 

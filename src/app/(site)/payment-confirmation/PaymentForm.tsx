@@ -42,7 +42,7 @@ export function PaymentForm() {
           list="payable-orders"
           value={orderNo}
           onChange={(e) => setOrderNo(e.target.value)}
-          placeholder="e.g. QT20261211-1234 or invoice no."
+          placeholder="e.g. 6601 or invoice no."
         />
         <datalist id="payable-orders">
           {payable.map((o) => (

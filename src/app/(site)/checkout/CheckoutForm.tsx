@@ -39,15 +39,13 @@ function CheckGroup({
   );
 }
 
-/** Mock: the real site creates a Sales Quote in Business Central here. */
-function newQuoteNumber() {
-  const d = new Date();
-  const ymd = `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, "0")}${String(d.getDate()).padStart(2, "0")}`;
-  return `QT${ymd}-${Math.floor(1000 + Math.random() * 9000)}`;
+/** Mock numbering (the old site used WooCommerce order numbers, e.g. 6507). With Business Central: the Sales Quote No. */
+function newQuoteNumber(existing: number) {
+  return String(6600 + existing + 1);
 }
 
 export function CheckoutForm() {
-  const { ready, user, cart, totals, addOrder, clearCart } = useStore();
+  const { ready, user, cart, totals, orders, addOrder, clearCart } = useStore();
   const router = useRouter();
   const [billing, setBilling] = useState<Address>(emptyAddress);
   const [shipDifferent, setShipDifferent] = useState(false);
@@ -93,7 +91,7 @@ export function CheckoutForm() {
     const id = crypto.randomUUID();
     const order: Order = {
       id,
-      number: newQuoteNumber(),
+      number: newQuoteNumber(orders.length),
       createdAt: new Date().toISOString(),
       status: "quotation",
       lines: cart,

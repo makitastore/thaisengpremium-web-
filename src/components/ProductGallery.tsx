@@ -18,9 +18,14 @@ export function ProductGallery({ images, name }: { images: ProductImage[]; name:
         aria-label={`Enlarge image of ${name}`}
       >
         <Image src={img.src} alt={img.alt} fill priority sizes="(min-width: 1024px) 560px, 100vw" className="object-cover" />
+        <span className="absolute bottom-5 left-5 flex h-10 w-10 items-center justify-center rounded-full bg-white text-text shadow-md">
+          <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth={1.6} aria-hidden>
+            <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+        </span>
       </button>
       {images.length > 1 && (
-        <div className="mt-3 grid grid-cols-5 gap-2">
+        <div className="mt-4 grid grid-cols-4 gap-3">
           {images.map((im, idx) => (
             <button
               key={im.src}

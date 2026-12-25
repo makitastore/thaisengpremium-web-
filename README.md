@@ -21,7 +21,7 @@ Demo sign-in (prototype only): `demo@thaisengpremium.test` / `demo1234`
 | Area | Status |
 | --- | --- |
 | Login gate (every page requires sign-in, no self-registration) | Mock account, unsigned cookie |
-| Home: hero, category banners, Best Seller of 2025, products by category tabs | Done (banner artwork still to be replaced) |
+| Home: hero, category banners, Best Seller of 2025, products by category tabs | Done (layout and photos matched to the old site) |
 | Products list (12 per page), categories, product page with gallery, options, packing info, related | Done — 29 real products |
 | Cart, mini-cart, handling fee (US$100 under US$3,000), total weight / CBM | Done (client-side) |
 | Checkout → **Issue Quotation** with the two "promotional goods" questions | Done — quotation stored in the browser |
@@ -54,5 +54,5 @@ src/
 2. **Real accounts** — replace `lib/auth.ts` with a proper identity provider and map each user to a BC Customer No.
 3. **Server-side storage** for carts, quotations and uploaded files (PO, bank slips) instead of localStorage.
 4. **E-mails** — quotation, PI, shipping documents, three payment reminders, sample order notifications.
-5. Replace placeholder banner images in `data/home.ts` with the original artwork; fill carton weight and dimensions in
-   the catalog.
+5. Carton weight / size / CBM are filled for 12 of 29 products (from the 2023 upload sheet and the live site); the rest
+   should come from Business Central item data. The third home banner and second hero slide are stand-ins.

@@ -34,3 +34,10 @@ export function formatDate(iso: string) {
     year: "numeric",
   });
 }
+
+/** "US $" and "390.00" separately, for the two-tone price on product pages. */
+export function splitMoney(value: number): [string, string] {
+  const full = money(value);
+  const i = full.indexOf("$");
+  return [full.slice(0, i).trim(), full.slice(i)];
+}

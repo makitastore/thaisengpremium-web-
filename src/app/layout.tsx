@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import "@fontsource/allura/400.css";
 import "@fontsource/jost/300.css";
 import "@fontsource/jost/400.css";
 import "@fontsource/jost/500.css";

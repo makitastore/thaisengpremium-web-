@@ -35,3 +35,13 @@ export const situationOptions = [
 ];
 
 export const sampleCarriers = ["DHL", "FedEx", "UPS", "TNT", "Other"];
+
+/** Issuer block printed on quotations (from the quotation PDF the old site generated). */
+export const quotationIssuer = {
+  name: "Thai Seng International (Thailand) Co., Ltd.",
+  lines: [
+    "178,178/1-2, BANGPLEE INDUSTRIAL ESTATE MOO.17 TAMBOL BANGSAO THONG, AMPHUR BANGSAO THONG,",
+    "SAMUTPRAKARN THAILAND 10570",
+    "Tel : 02-136-2701-4 Fax : 02-136-2705",
+  ],
+};

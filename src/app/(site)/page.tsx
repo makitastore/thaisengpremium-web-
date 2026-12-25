@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { CategoryTabs } from "@/components/CategoryTabs";
 import { HeroSlider } from "@/components/HeroSlider";
-import { ProductCard } from "@/components/ProductCard";
+import { ProductGrid } from "@/components/ProductCard";
 import { commerce, productsInCategory } from "@/lib/commerce";
 import { banners, bestSellers, heroSlides, homeTabs } from "@/data/home";
 
@@ -51,30 +51,27 @@ export default async function HomePage() {
       </section>
 
       {/* Best sellers */}
-      <section className="container-site mt-20 grid gap-10 lg:grid-cols-4 lg:items-center">
-        <div className="text-center lg:text-left">
-          <h2 className="font-heading text-[40px] font-normal leading-tight">
-            Best Seller
-            <br />
-            <span className="text-accent">of 2025</span>
+      <section className="container-site mt-24">
+        <div className="mx-auto max-w-xl text-center">
+          <h2 className="font-normal leading-none">
+            <span className="block font-[family-name:var(--font-script)] text-[72px] text-ink lg:text-[96px]">Best Seller</span>
+            <span className="mt-1 block text-[32px] lg:text-[40px]">of 2025</span>
           </h2>
-          <p className="mt-4 text-muted">Check out our amazing new arrivals and all of Makita gear</p>
-          <Link href="/shop" className="btn mt-6">
+          <p className="mt-5 text-[17px] text-muted">Check out our amazing new arrivals and all of Makita gear</p>
+          <Link href="/shop" className="btn mt-7 px-6 py-3 text-[16px]">
             Shop Now
           </Link>
         </div>
-        <div className="grid grid-cols-2 gap-x-5 gap-y-10 md:grid-cols-3 lg:col-span-3">
-          {best.map((p) => (
-            <ProductCard key={p.id} product={p} />
-          ))}
+        <div className="mt-14">
+          <ProductGrid products={best} />
         </div>
       </section>
 
       {/* Our products by category */}
       <section className="container-site mt-24">
-        <div className="mb-8 text-center">
-          <h2 className="font-heading text-[40px] font-normal">Our Products</h2>
-          <p className="mt-2 text-muted">Browse by Category</p>
+        <div className="mb-12 text-center">
+          <h2 className="text-[36px] font-normal lg:text-[42px]">Our Products</h2>
+          <p className="mt-3 text-[18px] text-muted">Browse by Category</p>
         </div>
         <CategoryTabs tabs={tabs} />
       </section>

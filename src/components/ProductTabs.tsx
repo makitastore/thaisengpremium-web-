@@ -6,15 +6,15 @@ export function ProductTabs({ tabs }: { tabs: { id: string; label: string; conte
   const [active, setActive] = useState(tabs[0]?.id);
   return (
     <div>
-      <div role="tablist" className="flex gap-1 border-b border-line">
+      <div role="tablist" className="flex flex-wrap gap-1 border-b border-line">
         {tabs.map((t) => (
           <button
             key={t.id}
             role="tab"
             aria-selected={active === t.id}
             onClick={() => setActive(t.id)}
-            className={`-mb-px border-b-2 px-5 py-3 font-heading text-[16px] ${
-              active === t.id ? "border-accent text-accent" : "border-transparent text-ink hover:text-accent"
+            className={`-mb-px border-b-2 px-5 py-3 text-[19px] font-medium ${
+              active === t.id ? "border-accent text-accent" : "border-transparent text-text hover:text-accent"
             }`}
           >
             {t.label}
@@ -22,7 +22,7 @@ export function ProductTabs({ tabs }: { tabs: { id: string; label: string; conte
         ))}
       </div>
       {tabs.map((t) => (
-        <div key={t.id} role="tabpanel" hidden={active !== t.id} className="py-8">
+        <div key={t.id} role="tabpanel" hidden={active !== t.id} className="py-7">
           {t.content}
         </div>
       ))}

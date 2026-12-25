@@ -47,7 +47,7 @@ export function ConfirmationForm() {
             ))}
           </select>
         ) : (
-          <input id="order" required value={orderNo} onChange={(e) => setOrderNo(e.target.value)} placeholder="e.g. QT20261211-1234" />
+          <input id="order" required value={orderNo} onChange={(e) => setOrderNo(e.target.value)} placeholder="e.g. 6601" />
         )}
       </div>
       <div className="field">

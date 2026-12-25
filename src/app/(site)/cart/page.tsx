@@ -7,7 +7,7 @@ export const metadata: Metadata = { title: "Cart" };
 export default function CartPage() {
   return (
     <>
-      <PageTitle title="Cart" crumbs={[{ label: "Cart" }]} />
+      <PageTitle title="Shopping cart" crumbs={[{ label: "Shopping cart" }]} />
       <div className="container-site py-10">
         <CartView />
       </div>
