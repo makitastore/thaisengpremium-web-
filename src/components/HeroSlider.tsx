@@ -20,17 +20,15 @@ export function HeroSlider({ slides }: { slides: Slide[] }) {
   }, [slides.length]);
 
   return (
-    <section className="relative h-[520px] overflow-hidden bg-[#cfe3f2] lg:h-[680px]" aria-roledescription="carousel">
+    <section className="relative h-[520px] overflow-hidden bg-[#d8e8f3] lg:h-[680px]" aria-roledescription="carousel">
       {slides.map((s, idx) => (
         <div
           key={s.title}
           className={`absolute inset-0 transition-opacity duration-1000 ${idx === i ? "opacity-100" : "pointer-events-none opacity-0"}`}
           aria-hidden={idx !== i}
         >
-          <div className="absolute inset-y-0 right-0 w-full lg:w-[58%]">
-            <Image src={s.image} alt="" fill priority={idx === 0} sizes="(min-width: 1024px) 58vw, 100vw" className="object-cover object-center" />
-          </div>
-          <div className="absolute inset-0 bg-gradient-to-r from-[#cfe3f2] via-[#cfe3f2]/70 to-transparent lg:from-42% lg:via-[#cfe3f2]/0 lg:via-60%" />
+          <Image src={s.image} alt="" fill priority={idx === 0} sizes="100vw" className="object-cover object-[65%_center]" />
+          <div className="absolute inset-0 bg-gradient-to-r from-white/45 via-white/0 to-transparent lg:from-transparent" />
           <div className="container-site relative flex h-full flex-col justify-center">
             <p className="font-heading text-[13px] uppercase tracking-[0.12em] text-accent">{s.eyebrow}</p>
             <h2 className="mt-4 max-w-[520px] font-heading text-[40px] font-normal leading-tight text-accent lg:text-[64px]">

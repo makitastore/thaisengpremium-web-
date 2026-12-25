@@ -21,7 +21,7 @@
     "6106.20.00"
    ],
    "cbm": 0.1,
-   "weightKg": 15,
+   "weightKg": 15.0,
    "dimensionsCm": [
     38,
     52,
@@ -94,9 +94,13 @@
    "hsCodes": [
     "8205.51"
    ],
-   "cbm": null,
-   "weightKg": null,
-   "dimensionsCm": null,
+   "cbm": 0.01,
+   "weightKg": 9.5,
+   "dimensionsCm": [
+    53,
+    10.5,
+    17
+   ],
    "options": [],
    "descriptionHtml": "<p>Country of origin: China</p>\n<p>Material: Metal</p>\n<p>Purchased in quantities: 300 PCS/ CARTON</p>\n<p>Price per unit: 2.80</p>\n<ul>\n<li>Durable metal construction for long-lasting use</li>\n<li>Compact size for easy carrying</li>\n</ul>",
    "images": [
@@ -126,9 +130,13 @@
    "hsCodes": [
     "9102.11.00"
    ],
-   "cbm": null,
-   "weightKg": null,
-   "dimensionsCm": null,
+   "cbm": 0.03,
+   "weightKg": 8.5,
+   "dimensionsCm": [
+    40,
+    30,
+    30
+   ],
    "options": [],
    "descriptionHtml": "<p>Country of origin: China</p>\n<p>Purchased in quantities: 100 PCS/ CARTON</p>\n<p>Price per unit: US$ 15.00</p>\n<p>Properties:<br />\nCase material: Black-plated alloy case with logo laser-engraved on the stainless-steel case back<br />\nStrap material: Black natural leather<br />\nDial: Gradual color dial with printed white logo<br />\nMovement: Miyota 2035 &#8211; a highly popular Japanese-made standard quartz movement with three-hand function (hour, minute, and second)<br />\nWater resistance: 3 ATM</p>",
    "images": [
@@ -158,9 +166,13 @@
    "hsCodes": [
     "6116.10.90"
    ],
-   "cbm": null,
-   "weightKg": null,
-   "dimensionsCm": null,
+   "cbm": 0.03,
+   "weightKg": 5.53,
+   "dimensionsCm": [
+    36,
+    27.5,
+    35
+   ],
    "options": [
     {
      "name": "Fits",
@@ -203,9 +215,13 @@
    "hsCodes": [
     "6505.00.90"
    ],
-   "cbm": null,
-   "weightKg": null,
-   "dimensionsCm": null,
+   "cbm": 0.09,
+   "weightKg": 8.0,
+   "dimensionsCm": [
+    52,
+    46,
+    36
+   ],
    "options": [],
    "descriptionHtml": "<p><span>Country of origin: China</span></p>\n<p><span>Material: Cotton 96%, Spandex 4% (Stretch Cotton)</span></p>\n<p>Head size: 58-59 cm for adult</p>\n<p>Color: Black</p>\n<p><span>Purchased in quantities: 100 PCS/ CARTON</span></p>\n<p><span>Price per unit: US$ 3.50</span></p>\n<p>Style: 5 panels structured baseball cap</p>\n<ul>\n<li>Inside fully front with fusible interlining &amp; polyester fabric lining</li>\n<li>Pre-curved peak with top stitch</li>\n<li>Back 4 panels with thread eyelets</li>\n<li>Self-fabric button on top</li>\n</ul>\n<p>Back Closure: Logo &#8220;Makita&#8221; embossed metal clip buckle with grommet hole, matt-silver color</p>\n<p>Logos:</p>\n<ul>\n<li>Center front: 3D embroidery &#8220;Makita&#8221; in white (approx. W 105 mm)</li>\n<li>Wearer back left: Flat embroidery red logo with white text &#8220;XGT&#8221; (approx. 41 mm)</li>\n</ul>",
    "images": [
@@ -263,9 +279,13 @@
    "hsCodes": [
     "9617.00.10"
    ],
-   "cbm": null,
-   "weightKg": null,
-   "dimensionsCm": null,
+   "cbm": 0.085,
+   "weightKg": 13.0,
+   "dimensionsCm": [
+    68,
+    45.5,
+    27.5
+   ],
    "options": [],
    "descriptionHtml": "<p>Country of origin: China</p>\n<p>Material: PP lid, Stainless steel #304 inner, Stainless steel #201 outer</p>\n<p>Capacity: 900 ml</p>\n<p>Purchase in quantities: 24 PCS/ CARTON</p>\n<p>Price per unit: US$ 6.30</p>\n<ul>\n<li>Test Report: <a href=\"https://thaisengpremium.com/wp-content/uploads/2025/06/LFGB-TESTING-PGS-240030.pdf\">LFGB TUMBLER TESTING REPORT</a></li>\n</ul>\n<p>&nbsp;</p>\n<p>Details</p>\n<ul>\n<li>Safe by food grade stainless steel</li>\n<li>Excellent temperature retention for both hot and cold with double-wall insulation</li>\n<li>Safe and rust-resistant</li>\n<li>New lid design with integrated handle-secure, leak-proof, and easy to carry</li>\n</ul>\n<p>&nbsp;</p>",
    "images": [
@@ -316,8 +336,12 @@
     "9102.11.00"
    ],
    "cbm": 0.023,
-   "weightKg": null,
-   "dimensionsCm": null,
+   "weightKg": 6.5,
+   "dimensionsCm": [
+    35,
+    28,
+    23
+   ],
    "options": [
     {
      "name": "Fits",
@@ -367,9 +391,13 @@
    "hsCodes": [
     "8203.20.00"
    ],
-   "cbm": null,
-   "weightKg": null,
-   "dimensionsCm": null,
+   "cbm": 0.022,
+   "weightKg": 12.0,
+   "dimensionsCm": [
+    42.5,
+    25,
+    21
+   ],
    "options": [],
    "descriptionHtml": "<p>Country of origin: China</p>\n<p>Material: Steel</p>\n<p>Purchased in quantities: 36 PCS/ CARTON</p>\n<p>Price per unit: US$ 9.00</p>\n<p>Packaging: 1 Pcs/ black gift box</p>\n<p>Features:</p>\n<ol>\n<li>Needle-nose pliers</li>\n<li>Wire cutters</li>\n<li>Wire stripper</li>\n<li>Carabiner</li>\n<li>large knife blade</li>\n<li>Bottle opener &amp; large flat screwdriver</li>\n<li>Philips screwdriver</li>\n<li>Can opener</li>\n</ol>",
    "images": [
@@ -431,9 +459,13 @@
    "hsCodes": [
     "3926.90.99"
    ],
-   "cbm": null,
-   "weightKg": null,
-   "dimensionsCm": null,
+   "cbm": 0.04,
+   "weightKg": 6.5,
+   "dimensionsCm": [
+    31,
+    24,
+    29
+   ],
    "options": [],
    "descriptionHtml": "<p>Country of origin: Thailand</p>\n<p>Material: High-quality PVC Rubber</p>\n<p>Purchased in quantities: 300 PCS/ CARTON</p>\n<p>Price per unit: US$ 0.90</p>\n<ul>\n<li>Breakable resistant</li>\n<li>Fade resistant</li>\n</ul>",
    "images": [
@@ -467,9 +499,13 @@
    "hsCodes": [
     "3926.90.99"
    ],
-   "cbm": null,
-   "weightKg": null,
-   "dimensionsCm": null,
+   "cbm": 0.04,
+   "weightKg": 6.5,
+   "dimensionsCm": [
+    31,
+    24,
+    29
+   ],
    "options": [],
    "descriptionHtml": "<p>Country of origin: Thailand</p>\n<p>Material: High-quality PVC Rubber</p>\n<p>Purchased in quantities: 300 PCS/ CARTON</p>\n<p>Price per unit: US$ 0.90</p>\n<ul>\n<li>Breakable resistant</li>\n<li>Fade resistant</li>\n</ul>",
    "images": [
@@ -503,9 +539,13 @@
    "hsCodes": [
     "9401.79.90"
    ],
-   "cbm": null,
-   "weightKg": null,
-   "dimensionsCm": null,
+   "cbm": 0.08,
+   "weightKg": 21.0,
+   "dimensionsCm": [
+    52,
+    36,
+    42
+   ],
    "options": [],
    "descriptionHtml": "<p>Material : 600D polyester fabric with powder coated metal framework</p>\n<p>Country of origin : China</p>\n<p>Purchased in quantities : 20 pcs / 1 carton</p>\n<p>Price per unit : US$6.50</p>\n<p>Open size: 28x28x23 cm</p>\n<p>Close size: 10x10x35 cm</p>\n<p>&#8211; Includes carrying bag</p>\n<p>&#8211; Load capacity is up to 100 kg</p>",
    "images": [
@@ -547,9 +587,13 @@
    "hsCodes": [
     "6203.39.00"
    ],
-   "cbm": null,
-   "weightKg": null,
-   "dimensionsCm": null,
+   "cbm": 0.08,
+   "weightKg": 14.6,
+   "dimensionsCm": [
+    36,
+    60,
+    40
+   ],
    "options": [
     {
      "name": "Fits",
@@ -612,9 +656,13 @@
    "hsCodes": [
     "6202.93"
    ],
-   "cbm": null,
-   "weightKg": null,
-   "dimensionsCm": null,
+   "cbm": 0.08,
+   "weightKg": 9.4,
+   "dimensionsCm": [
+    36,
+    60,
+    40
+   ],
    "options": [
     {
      "name": "Fits",
@@ -676,9 +724,13 @@
    "hsCodes": [
     "4202.12.99"
    ],
-   "cbm": null,
-   "weightKg": null,
-   "dimensionsCm": null,
+   "cbm": 0.12,
+   "weightKg": 16.1,
+   "dimensionsCm": [
+    43,
+    56,
+    49
+   ],
    "options": [],
    "descriptionHtml": "<p><span>Country of origin: Thailand</span></p>\n<p><span>Purchased in quantities: 250 PCS/ CARTON</span></p>\n<p><span>Price per unit: US$ 6.70</span></p>\n<p>Size (W x H x T): 13 cm x 16.5 cm x 3.5 cm</p>\n<p><span>Body material: Cloth 1680 PU<br />\n</span><span>Lining material: 210 PU</span></p>\n<ul>\n<li>Water resistant</li>\n<li>Front mesh pocket for quick-access items</li>\n<li>Inside round loop for keychain attachment</li>\n<li>Adjustable black-and-white braided cord strap</li>\n</ul>\n<p>&nbsp;</p>",
    "images": [
@@ -723,9 +775,13 @@
    "hsCodes": [
     "6109.10.00"
    ],
-   "cbm": null,
-   "weightKg": null,
-   "dimensionsCm": null,
+   "cbm": 0.07,
+   "weightKg": 14.4,
+   "dimensionsCm": [
+    33,
+    46,
+    43
+   ],
    "options": [
     {
      "name": "Color",
@@ -801,9 +857,13 @@
    "hsCodes": [
     "8205.20"
    ],
-   "cbm": null,
-   "weightKg": null,
-   "dimensionsCm": null,
+   "cbm": 0.02,
+   "weightKg": 11.8,
+   "dimensionsCm": [
+    39,
+    30,
+    20.5
+   ],
    "options": [],
    "descriptionHtml": "<p>Country of origin: China</p>\n<p>Material: Stainless and Aluminum</p>\n<p>Purchased in quantities: 24 PCS/ CARTON</p>\n<p>Price per unit: US$ 12.00</p>\n<p>Packaging: 1 Pcs with black pouch/ black gift box</p>\n<p>Features:</p>\n<ol>\n<li>Hammer</li>\n<li>Hex Wrench</li>\n<li>Screwdriver</li>\n<li>Bottle Opener</li>\n<li>Half Serrated Knife Blade</li>\n<li>Pliers &amp; Wire Cutter</li>\n<li>Slot Screwdriver</li>\n<li>File &amp; Large Flat Screwdriver</li>\n<li>Fire Starter &amp; Survival Whistle</li>\n</ol>",
    "images": [
@@ -880,9 +940,13 @@
    "hsCodes": [
     "9401.79.90"
    ],
-   "cbm": null,
-   "weightKg": null,
-   "dimensionsCm": null,
+   "cbm": 0.08,
+   "weightKg": 21.0,
+   "dimensionsCm": [
+    52,
+    36,
+    42
+   ],
    "options": [],
    "descriptionHtml": "<p>Country of origin: China</p>\n<p>Material: 600D Polyester fabric with powder coated metal framework</p>\n<p>Open size: 28 cm x 28 cm x 23 cm</p>\n<p>Close size: 10 cm x 10 cm x 35 cm</p>\n<p>Purchased in quantities: 20 PCS/ CARTON</p>\n<p>Price per unit: US$ 6.50</p>\n<p>Packaging: 1 Pcs with carrying bag</p>\n<p><strong>**Load capacity is up to 100 kg</strong></p>",
    "images": [
@@ -932,7 +996,7 @@
     "3923.30.90"
    ],
    "cbm": 0.06,
-   "weightKg": 7,
+   "weightKg": 7.0,
    "dimensionsCm": [
     37,
     37,
@@ -982,9 +1046,13 @@
    "hsCodes": [
     "8201.30.10"
    ],
-   "cbm": null,
-   "weightKg": null,
-   "dimensionsCm": null,
+   "cbm": 0.06,
+   "weightKg": 12.8,
+   "dimensionsCm": [
+    43,
+    33.6,
+    41.5
+   ],
    "options": [],
    "descriptionHtml": "<p>Country of origin: Taiwan</p>\n<p>Purchased in quantities: 20 SETS/ CARTON</p>\n<p>Package: 1 set packed in a white box with one-color printed logo (32.5 × 10 × 7.5 cm)</p>\n<p>Price per unit: US$ 9.00</p>\n<p>Materials:</p>\n<ul>\n<li>Trowel (282 mm) &#8211; CR-Molybdenum alloy steel blade with PP/TPR ergonomic handle</li>\n<li>Cultivator (257 mm) -Iron blade with PP/TPR ergonomic handle</li>\n<li>Weeder with Lever (330 mm) &#8211; Iron blade with PP/TPR ergonomic handle</li>\n</ul>",
    "images": [
@@ -1021,9 +1089,13 @@
    "hsCodes": [
     "4202.22.20"
    ],
-   "cbm": null,
-   "weightKg": null,
-   "dimensionsCm": null,
+   "cbm": 0.07,
+   "weightKg": 16.75,
+   "dimensionsCm": [
+    40,
+    43,
+    40
+   ],
    "options": [],
    "descriptionHtml": "<p>Country of origin: China</p>\n<p>Material: 12 oz. Primary Color Canvas</p>\n<p>Size (W x H x D): 36 cm x 38.5 cm x 7 cm (Bottom gusset)</p>\n<p>Handle: 2.3 cm x 60 cm</p>\n<p>Purchased in quantities: 100 PCS/ CARTON</p>\n<p>Price per unit: US$ 2.50</p>\n<p>&nbsp;</p>",
    "images": [
@@ -1061,11 +1133,11 @@
     "6105.10.00"
    ],
    "cbm": 0.07,
-   "weightKg": null,
+   "weightKg": 14.0,
    "dimensionsCm": [
     35,
     56,
-    41
+    35
    ],
    "options": [
     {
@@ -1121,12 +1193,12 @@
    "hsCodes": [
     "6109.10.00"
    ],
-   "cbm": 0.08,
+   "cbm": 0.07,
    "weightKg": 13.0,
    "dimensionsCm": [
     35,
-    36,
-    41
+    56,
+    35
    ],
    "options": [
     {
@@ -1178,7 +1250,7 @@
    "hsCodes": [
     "3926.90.90"
    ],
-   "cbm": 0.034,
+   "cbm": 0.05,
    "weightKg": 12.3,
    "dimensionsCm": [
     48,
@@ -1237,7 +1309,7 @@
    "hsCodes": [
     "8205.59.00"
    ],
-   "cbm": 0.02,
+   "cbm": 0.03,
    "weightKg": 14.6,
    "dimensionsCm": [
     30.5,
@@ -1359,7 +1431,7 @@
    "hsCodes": [
     "9617.00.10"
    ],
-   "cbm": 0.042,
+   "cbm": 0.04,
    "weightKg": 9.85,
    "dimensionsCm": [
     45,
@@ -1410,7 +1482,7 @@
    "hsCodes": [
     "6601.91.00"
    ],
-   "cbm": 0.04,
+   "cbm": 0.02,
    "weightKg": 11.0,
    "dimensionsCm": [
     26,

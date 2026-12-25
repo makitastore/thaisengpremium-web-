@@ -1,48 +1,33 @@
 /**
  * Home page content (was Slider Revolution + Elementor on the old site).
- * Hero and banners use the same lifestyle photos as the old slider/banners where they were in the catalog;
- * the third banner and the second slide are stand-ins.
+ * Images are the originals from thaisengpremium.com/wp-content/uploads.
  */
 export const heroSlides = [
   {
     eyebrow: "Menswear",
     title: "XGT Beyond Limits",
     cta: { label: "Shop now", href: "/product-category/clothing" },
-    image: "/images/banner-xgt-t-shirt-50pc-2.webp",
+    image: "/images/hero-menswear.webp",
   },
   {
-    eyebrow: "New arrival",
-    title: "CoolDry Polo",
-    cta: { label: "Shop now", href: "/product/cooldry-polo-50-pcs" },
-    image: "/images/products/cooldry-polo-50-pcs-2.webp",
+    eyebrow: "Branded gear",
+    title: "Innovation",
+    cta: { label: "Shop now", href: "/product-category/gear" },
+    image: "/images/hero-gear.webp",
+  },
+  {
+    eyebrow: "Headwear",
+    title: "XGT Beyond Limits",
+    cta: { label: "Shop now", href: "/product-category/headwear" },
+    image: "/images/hero-headwear.webp",
   },
 ];
 
+/** Banner artwork already contains its headline text; only the link is added. */
 export const banners = [
-  {
-    kicker: "Find your gear",
-    title: "Thermal Mug",
-    sub: "From Thaiseng Premium Goods",
-    href: "/product/mug-cup-24pcs",
-    image: "/images/banner-mug-cup-24pcs-4.webp",
-    dark: true,
-  },
-  {
-    kicker: "Find your new gear",
-    title: "Makita Cap",
-    sub: "Now arrival!",
-    href: "/product/cap-100pcs",
-    image: "/images/banner-cap-100pcs-6.webp",
-    dark: true,
-  },
-  {
-    kicker: "Outdoor",
-    title: "Folding Chair",
-    sub: "Blue & Olive",
-    href: "/product-category/gear",
-    image: "/images/banner-mini-folding-chair-20pcs-4.webp",
-    dark: true,
-  },
+  { alt: "Find your gear: Thermal Mug, from Thaiseng Premium Goods", href: "/product/mug-cup-24pcs", image: "/images/banner-thermal-mug.webp" },
+  { alt: "Find your new gear: Makita Cap, now arrival", href: "/product/cap-100pcs", image: "/images/banner-makita-cap.webp" },
+  { alt: "Find your gear: XGT Polo Shirt, from Thaiseng Premium Goods", href: "/product/xgt-polo-shirt-50pcs", image: "/images/banner-xgt-polo.webp", light: true },
 ];
 
 /** Slugs shown under "Best Seller of 2025". */

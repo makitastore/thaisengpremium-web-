@@ -54,5 +54,4 @@ src/
 2. **Real accounts** — replace `lib/auth.ts` with a proper identity provider and map each user to a BC Customer No.
 3. **Server-side storage** for carts, quotations and uploaded files (PO, bank slips) instead of localStorage.
 4. **E-mails** — quotation, PI, shipping documents, three payment reminders, sample order notifications.
-5. Carton weight / size / CBM are filled for 12 of 29 products (from the 2023 upload sheet and the live site); the rest
-   should come from Business Central item data. The third home banner and second hero slide are stand-ins.
+5. Carton weight / size / CBM for all 29 products, hero slides and banners are the originals from the old site (Dec 2026).
